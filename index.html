@@ -1981,7 +1981,54 @@ if(isPhoneCall()){
   window.addEventListener('resize',callViewport);window.visualViewport?.addEventListener('resize',callViewport);
   window.addEventListener('pageshow',callViewport);
 }
-</script></head>
+</script><style id="room-mailbox-style">
+.iconGrid .mailTile {
+  grid-column:1/-1;
+  min-height:82px;
+  flex-direction:row;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+}
+.iconGrid .mailTile .nm {margin:0}
+.mailCount,.mailMeta,.mailFeedback,#mailNotice,.mailEmpty {font-size:13px;color:var(--fg-3);font-weight:400}
+.mailCount,.mailMeta.is-new {color:var(--fg)}
+.mailCount::before,.mailMeta.is-new::before {
+  content:"";display:inline-block;width:6px;height:6px;border-radius:50%;
+  background:#ffcedc;vertical-align:middle;margin-right:8px
+}
+#viewMailbox {position:relative;z-index:2}
+#mailDays {max-width:760px;margin:0 auto}
+#mailNotice:not(:empty),.mailEmpty {padding:24px 0;text-align:center}
+#viewMailbox .mailDay {margin:0 0 12px;padding:0;overflow:hidden}
+.mailOpen,.mailRetry {
+  background:none;border:0;font:inherit;cursor:pointer;color:var(--fg);text-align:left;
+  -webkit-tap-highlight-color:transparent
+}
+.mailOpen {
+  width:100%;padding:24px;display:flex;gap:10px;justify-content:space-between;
+  align-items:center;flex-wrap:wrap;min-height:78px;scroll-margin-top:98px
+}
+.mailOpen:focus-visible,.mailRetry:focus-visible {outline:2px solid var(--fg);outline-offset:-4px}
+.mailDate {font-size:17px;line-height:1.5;font-weight:400}
+.mailMeta {font-size:13px;white-space:nowrap}
+.mailPaper {margin:0 24px;padding:8px 0 16px;border-top:1px solid var(--line);color:var(--fg-2)}
+.mailEntry {display:grid;grid-template-columns:60px minmax(0,1fr);gap:12px;padding:22px 0}
+.mailEntry + .mailEntry {border-top:1px solid rgba(255,255,255,.09)}
+.mailEntry time {font-size:13px;line-height:2.35;color:var(--fg-3);font-variant-numeric:tabular-nums}
+.mailEntry .mailBody {white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.95;font-size:16px;margin:0;color:var(--fg);user-select:text}
+.mailRetry {min-height:44px;margin-left:12px;text-decoration:underline}
+@media(max-width:560px) {
+  .iconGrid .mailTile {min-height:72px;padding:20px 22px}
+  .mailOpen {padding:20px;min-height:70px}
+  .mailPaper {margin:0 20px}
+  .mailEntry {grid-template-columns:1fr;gap:6px;padding:19px 0}
+  .mailEntry time {line-height:1.5;font-size:12px}
+  .mailMeta {font-size:12px}
+  .mailDate {font-size:16px}
+}
+</style>
+</head>
 <body>
 <div class="xh-scene" aria-hidden="true"><div class="xh-landscape"><img src="/portal-assets/xiaohua-autumn-ddd1901b1689.webp" alt="" fetchpriority="high"></div></div>
 
@@ -2036,6 +2083,10 @@ if(isPhoneCall()){
 
 <!-- Room 二级落地页（icon 宫格）—— JS 渲染 -->
 <div id="viewRoom" hidden></div>
+<div id="viewMailbox" hidden>
+  <div id="mailNotice" role="status"></div>
+  <div id="mailDays"></div>
+</div>
 <div id="viewMusic" hidden></div>
 <button id="musicDock" hidden type="button" onclick="show('room/music')"></button>
 
@@ -4325,6 +4376,7 @@ const TOPBARS = {
   'room':         ['Room',      ''],
   'call':         ['Call',      ''],          // ★ 2026-10-05：第三格改用 Call
   'me':           ['我',        ''],
+  'room/mailbox': ['信箱', '留给你的话'],
   'room/journal': ['日记',      ''],
   'room/mood':    ['感受',  ''],
   'room/room':   ['Room 内容', ''],
@@ -4348,6 +4400,7 @@ const ROUTES = {
   'call':        {el:'page14',   lvl:1, title:'Call'},   // ★ 2026-10-05：第三格
   'me':          {el:'viewMe',   lvl:1, title:'我'},
   // 二级/三级（Room 之下）—— 进这些时底部 tab 仍高亮 Room
+  'room/mailbox':{el:'viewMailbox',lvl:2,title:'信箱',parent:'room'},
   'room/journal':{el:'page2',    lvl:2, title:'日记',     parent:'room'},
   'room/mood':   {el:'page6',    lvl:2, title:'感受', parent:'room', alias:'page6'},
   'room/room':   {el:'page1',    lvl:2, title:'Room 内容',parent:'room'},
@@ -4384,7 +4437,7 @@ const LEGACY = {
   'todo':'room/list',
 };
 
-const ALL_VIEWS = ['app','viewRoom','viewMe','page1','page2','page3','page4',
+const ALL_VIEWS = ['app','viewRoom','viewMailbox','viewMe','page1','page2','page3','page4',
                    'page5','page6','page7','page8','page9','page10','page11',
                    'page12','page13','page14','viewMusic'];
 
@@ -4430,6 +4483,7 @@ function show(route, push){
  document.body.classList.toggle('xh-list-page',route==='room/list');
   if(route==='room/music')ensureMusicView();
   updateMusicVisibility(route);
+  roomMail.navigate(route);
   const r = ROUTES[route] || ROUTES.board;
   ALL_VIEWS.forEach(id=>{
     const el=document.getElementById(id);
@@ -5007,7 +5061,10 @@ function renderRoomIndex(){
     ['memory', 'Memory'],
   ];
   host.innerHTML=`<section class="glass">
-    <div class="iconGrid">${items.map(([k,nm])=>`
+    <div class="iconGrid">
+      <button type="button" class="iconTile mailTile" data-go="room/mailbox">
+        <span class="nm">信箱</span><span class="mailCount" hidden></span>
+      </button>${items.map(([k,nm])=>`
       <button class="iconTile" data-go="room/${k}">
         <svg viewBox="0 0 24 24">${ICONS[k]}</svg>
         <span class="nm">${nm}</span>
@@ -5016,6 +5073,7 @@ function renderRoomIndex(){
   host.querySelectorAll('[data-go]').forEach(b=>{
     b.addEventListener('click',()=>show(b.dataset.go));
   });
+  roomMail.updateBadge();
 }
 
 // ══ 「我」：小华个人设定（★ 2026-09-20 大小姐重排 + 清文案）══════
@@ -5276,6 +5334,195 @@ document.addEventListener('visibilitychange',()=>{
 // ★ 2026-10-05：视口变化（旋转/地址栏折叠）也重算占位
 window.addEventListener('resize', ()=>{ try{ syncBottomSpacer(); }catch(e){} });
 window.addEventListener('orientationchange', ()=>{ setTimeout(()=>{ try{ syncBottomSpacer(); }catch(e){} }, 200); });
+
+// One envelope per Shanghai calendar day. Only acknowledge the items actually opened.
+const roomMail = (() => {
+  const list = document.getElementById('mailDays');
+  const note = document.getElementById('mailNotice');
+  const clock = new Intl.DateTimeFormat('zh-CN', {
+    hour:'2-digit', minute:'2-digit', hourCycle:'h23', timeZone:'Asia/Shanghai'
+  });
+  const dateLabel = new Intl.DateTimeFormat('zh-CN', {
+    month:'long', day:'numeric', weekday:'long', timeZone:'Asia/Shanghai'
+  });
+  let days = null;
+  let revision = 0;
+  let reading = null;
+  let loading = false;
+  let pageSize = 14;
+
+  function element(tag, cls, label) {
+    const node = document.createElement(tag);
+    node.className = cls;
+    if(label !== undefined) node.textContent = label;
+    return node;
+  }
+
+  function updateBadge() {
+    const badge = document.querySelector('#viewRoom .mailCount');
+    if(!badge || !days) return;
+    const n = days.filter(d => d.unread).length;
+    badge.textContent = n ? n + ' 封未读' : '';
+    badge.hidden = !n;
+  }
+
+  async function request(suffix, options = {}) {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 15000);
+    try {
+      const response = await fetch(_api('/room-mailbox' + suffix), {
+        cache:'no-store', signal:controller.signal, headers:_hdr(), ...options
+      });
+      if(!response.ok) throw Error();
+      return await response.json();
+    } finally {
+      clearTimeout(timeout);
+    }
+  }
+
+  function retry(host, message, action) {
+    host.replaceChildren(element('span','',message));
+    const button = element('button','mailRetry','重试');
+    button.onclick = () => { host.replaceChildren(); action(); };
+    host.append(button);
+  }
+
+  function status(day) {
+    return day.count + ' 则留言' + (day.unread ? ' · 未读' : '');
+  }
+
+  async function acknowledge(day, ids, host, summary) {
+    try {
+      const result = await request('/' + day.day + '/read', {
+        method:'POST', headers:{..._hdr(),'Content-Type':'application/json'},
+        body:JSON.stringify(ids)
+      });
+      if(!result.ok) throw Error();
+      revision++;
+      day.unread = 0;
+      summary.textContent = status(day);
+      summary.classList.remove('is-new');
+      updateBadge();
+    } catch {
+      retry(host,'已读状态未保存',() => acknowledge(day,ids,host,summary));
+    }
+  }
+
+  async function openLetter(day, panel, summary, button) {
+    if(reading) {
+      reading.panel.hidden = true;
+      reading.button.setAttribute('aria-expanded','false');
+      reading.panel.replaceChildren();
+      const same = reading.panel === panel;
+      reading = null;
+      if(same) { refresh(); return; }
+    }
+    const current = {panel,button};
+    reading = current;
+    revision++;
+    panel.hidden = false;
+    button.setAttribute('aria-expanded','true');
+    panel.textContent = '正在拆信…';
+    if(button.getBoundingClientRect().top < 0) button.scrollIntoView({block:'start'});
+    try {
+      const {letters} = await request('/' + day.day);
+      if(reading !== current || routeOf() !== 'room/mailbox') return;
+      if(!letters?.length) throw Error();
+      const entries = letters.map(item => {
+        const entry = element('article','mailEntry');
+        const at = new Date(item.at * 1000);
+        const time = element('time','',clock.format(at));
+        time.dateTime = at.toISOString();
+        entry.append(time, element('p','mailBody',item.body));
+        return entry;
+      });
+      const feedback = element('div','mailFeedback');
+      feedback.setAttribute('role','status');
+      panel.replaceChildren(...entries, feedback);
+      day.count = letters.length;
+      const ids = letters.filter(item => item.unread).map(item => item.id);
+      if(ids.length) await acknowledge(day,ids,feedback,summary);
+      else { day.unread = 0; summary.textContent = status(day); summary.classList.remove('is-new'); updateBadge(); }
+    } catch {
+      if(reading === current) retry(panel,'暂时没能打开这封信',() => {
+        reading = null;
+        openLetter(day,panel,summary,button);
+      });
+    }
+  }
+
+  function render(start = 0) {
+    if(!start) list.replaceChildren();
+    if(!days.length) {
+      list.append(element('p','mailEmpty','还没有来信。'));
+      return;
+    }
+    const year = new Date().toLocaleDateString('en-CA',{year:'numeric',timeZone:'Asia/Shanghai'});
+    for(const day of days.slice(start,pageSize)) {
+      const card = element('section','glass mailDay');
+      const button = element('button','mailOpen');
+      const label = (day.day.startsWith(year) ? '' : day.day.slice(0,4) + '年') +
+        dateLabel.format(new Date(day.day + 'T12:00:00+08:00'));
+      const meta = element('span','mailMeta' + (day.unread ? ' is-new' : ''),status(day));
+      const panel = element('div','mailPaper');
+      panel.id = 'letter-' + day.day;
+      panel.hidden = true;
+      button.setAttribute('aria-expanded','false');
+      button.setAttribute('aria-controls',panel.id);
+      button.append(element('span','mailDate',label),meta);
+      button.onclick = () => openLetter(day,panel,meta,button);
+      card.append(button,panel);
+      list.append(card);
+    }
+    if(days.length > pageSize) {
+      const more = element('button','backbtn','查看更早的信');
+      more.onclick = () => {
+        const offset = pageSize;
+        more.remove();
+        pageSize += 14;
+        render(offset);
+        list.children[offset]?.querySelector('button')?.focus({preventScroll:true});
+      };
+      list.append(more);
+    }
+  }
+
+  async function refresh() {
+    const here = routeOf();
+    if(loading || reading || document.hidden || !['room','room/mailbox'].includes(here)) return;
+    const start = revision;
+    loading = true;
+    if(!days) note.textContent = '正在取信…';
+    try {
+      const data = await request('');
+      if(start !== revision) return;
+      if(!Array.isArray(data.days)) throw Error();
+      note.replaceChildren();
+      const changed = JSON.stringify(days) !== JSON.stringify(data.days);
+      if(changed) days = data.days;
+      updateBadge();
+      if(here === 'room/mailbox' && (changed || !list.childElementCount)) render();
+    } catch {
+      retry(note,'暂时读不到信箱',refresh);
+    } finally {
+      loading = false;
+      if(here !== routeOf() && ['room','room/mailbox'].includes(routeOf())) refresh();
+    }
+  }
+
+  function navigate(route) {
+    if(route !== 'room/mailbox') {
+      if(reading) { reading = null; revision++; }
+      list.replaceChildren();
+    }
+    if(route === 'room' || route === 'room/mailbox') queueMicrotask(refresh);
+  }
+
+  document.addEventListener('visibilitychange',refresh);
+  window.addEventListener('pageshow',refresh);
+  setInterval(refresh,60000);
+  return {navigate,updateBadge};
+})();
 
 // 初始页：URL 带 hash 就打开对应页（旧 #p0~#p9 自动兼容）
 _lastHash=location.hash;
