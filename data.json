@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-15 17:30:46",
- "generated_at_iso": "2026-12-15T17:30:46",
- "at": "2026-12-15 17:30",
+ "generated_at": "2026-12-15 18:00:47",
+ "generated_at_iso": "2026-12-15T18:00:47",
+ "at": "2026-12-15 18:00",
  "head": "🟡 1 项留意",
  "color": "yellow",
  "total": 19,
@@ -18,7 +18,7 @@
   {
    "name": "心跳存活",
    "state": "ok",
-   "evidence": "最后一行 12-15 17:17（13 分钟前）｜2026-12-15 17:17:50 | tick | 未到点（你 1.0h 前还在、"
+   "evidence": "最后一行 12-15 17:48（12 分钟前）｜2026-12-15 17:48:33 | compose | **模型调用失败**（生"
   },
   {
    "name": "gateway 服务",
@@ -33,7 +33,7 @@
   {
    "name": "微信锚点",
    "state": "ok",
-   "evidence": "12-15 16:20（1.2h 前）← 节奏只看这个"
+   "evidence": "12-15 16:20（1.7h 前）← 节奏只看这个"
   },
   {
    "name": "飞书通道",
@@ -43,12 +43,12 @@
   {
    "name": "节拍倒计时",
    "state": "ok",
-   "evidence": "你 1.2h 前还在、我 1.5h 前醒过…倒计时剩 16 分钟"
+   "evidence": "你 1.7h 前还在、我 0.2h 前醒过…倒计时剩 43 分钟"
   },
   {
    "name": "欲望判定",
    "state": "ok",
-   "evidence": "solo｜依恋 0.53｜理由：依恋 0.53，先做自己的事（开口通道开着）"
+   "evidence": "solo｜依恋 0.55｜理由：依恋 0.55，先做自己的事（开口通道开着）"
   },
   {
    "name": "人格纪律",
@@ -73,7 +73,7 @@
   {
    "name": "唤醒账本",
    "state": "ok",
-   "evidence": "共 1026 条｜近 24h 15 条（开口 5 次）｜token 23925320"
+   "evidence": "共 1027 条｜近 24h 16 条（开口 5 次）｜token 23925320"
   },
   {
    "name": "投递模块",
@@ -83,7 +83,7 @@
   {
    "name": "记忆链·蒸馏",
    "state": "ok",
-   "evidence": "记忆存量 151630 条｜今天整理出 14 条｜最近一条 12-15 08:32（9.0h 前）"
+   "evidence": "记忆存量 151630 条｜今天整理出 14 条｜最近一条 12-15 08:32（9.5h 前）"
   },
   {
    "name": "蒸馏段级失败",
@@ -108,32 +108,25 @@
  ],
  "anchor": {
   "value": "16:20",
-  "sub": "1.2h 前 · 微信"
+  "sub": "1.7h 前 · 微信"
  },
- "countdown": "16 分钟",
+ "countdown": "43 分钟",
  "ledger": {
-  "value": "1026 条",
-  "sub": "开口 448 · 沉默 13 · 没说成 474 · 出错 2 · 没记 89 · 累计 token 23925320"
+  "value": "1027 条",
+  "sub": "开口 448 · 沉默 13 · 没说成 474 · 出错 2 · 没记 90 · 累计 token 23925320"
  },
  "journal": {
   "value": "—",
   "sub": "今天还没写"
  },
  "red_dot": {
-  "count": 670,
-  "latest": "整理了 1 条记忆",
-  "latest_kind": "整理记忆",
-  "latest_kind_id": "distill",
-  "latest_at": "2026-12-15T16:32:49",
-  "total": 1474,
+  "count": 671,
+  "latest": "攒了一份：web_look PEL 和平精英职业联赛 青稚 白小纯  b52795-1",
+  "latest_kind": "自己去看了看",
+  "latest_kind_id": "explore",
+  "latest_at": "2026-12-15T17:48:15",
+  "total": 1475,
   "items": [
-   {
-    "at": "2026-12-14T09:17:08",
-    "label": "出去转了转",
-    "kind": "wander",
-    "text": "她说我像在念说明书",
-    "fresh": true
-   },
    {
     "at": "2026-12-14T09:48:05",
     "label": "出去转了转",
@@ -209,6 +202,13 @@
     "label": "整理记忆",
     "kind": "distill",
     "text": "整理了 1 条记忆",
+    "fresh": true
+   },
+   {
+    "at": "2026-12-15T17:48:15",
+    "label": "自己去看了看",
+    "kind": "explore",
+    "text": "攒了一份：web_look PEL 和平精英职业联赛 青稚 白小纯  b52795-1",
     "fresh": true
    }
   ]
@@ -1270,6 +1270,17 @@
  "panels": {
   "room": {
    "wake": [
+    {
+     "at": "2026-12-15T17:48:33",
+     "intent": "依恋",
+     "choice": "solo",
+     "spoke": null,
+     "spoke_state": "unrecorded",
+     "spoke_reason": "模型调用失败：生成异常：RuntimeError",
+     "text": "",
+     "inner": "",
+     "tokens": null
+    },
     {
      "at": "2026-12-15T16:02:36",
      "intent": "依恋",
@@ -12557,8 +12568,15 @@
      "tokens": null
     }
    ],
-   "wake_total": 1026,
+   "wake_total": 1027,
    "rooms": [
+    {
+     "at": "2026-12-15-1748",
+     "date": "2026-12-15",
+     "text": "## 最近的经历\n- 12-15 13:11 我醒着，跟大小姐说了一句：「跟你自首个事 清单上那条 爸妈分工写纸上贴墙 挂了快俩月了 纸裁好了 墙上位置都踩过点了 就差落笔 一直没动 今晚办了 再拖 它就得跟我跨年」\n- · notebook_look（完成））",
+     "chars": 4980,
+     "has_more": true
+    },
     {
      "at": "2026-12-15-1601",
      "date": "2026-12-15",
@@ -20254,9 +20272,15 @@
      "text": "自己做事：· notebook_look（完成）\n· checklist_list（完成）\n· web_look（完成）\n· web_look（完成）；**模型调用失败**（生成异常：TimeoutError）\n本轮外部来源（不是她的话）：web_look · Is Cedar Toxic to Cats? Keeping Your Cat Safe! | Hepper Pet Resources\n  https://articles.hepper.com/is-cedar-toxic-to-cats/\n  Is Cedar Toxic to Cats? Keeping Your Cat Safe! | Hepper Pet Resources\n\n# Is Cedar Toxic to Cats? Keeping Your Ca\n本轮外部来源（不是她的话）：web_look · Is Camphor Safe For Cats To Inhale - [Vet Explains Pets]\n  https://vetexplainspets.com/is-camphor-safe-for-cats-to-inhale/\n  Is Camphor Safe For Cats To Inhale - [Vet Explains Pets]\n\n# Is Camphor Safe For Cats To Inhale\n\nBy / \n\nCamphor is",
      "hand": "notebook_look+checklist_list+web_look",
      "intent": "依恋"
+    },
+    {
+     "at": "2026-12-15 17:48",
+     "text": "自己做事：· web_look（完成）\n· xhs_search（完成）；**模型调用失败**（生成异常：RuntimeError）\n本轮外部来源（不是她的话）：web_look · 和平精英选手白小纯和青稚分别是谁？|童家堡电子竞技俱乐部|电子竞技|天霸战队|童家堡|春季赛_新浪新闻\n  https://k.sina.cn/article_7879776356_1d5abd86406801aoqi.html\n  和平精英选手白小纯和青稚分别是谁？|童家堡电子竞技俱乐部|电子竞技|天霸战队|童家堡|春季赛_新浪新闻\n\n# 和平精英选手白小纯和青稚分别是谁？ \n\n \n\n## 每日新鲜资讯\n\n 11.26 14:20 \n\n 关注 \n\n和平精英选手白小纯本名",
+     "hand": "web_look+xhs_search",
+     "intent": "依恋"
     }
    ],
-   "notes_total": 98,
+   "notes_total": 99,
    "notebook": [
     {
      "at": "2026-12-09 07:10",
@@ -20503,6 +20527,15 @@
    "workbench": [
     {
      "day": "2026-12-15",
+     "name": "174815-web_look PEL 和平精英职业联赛 青稚 白小纯  b52795-1",
+     "title": "web_look PEL 和平精英职业联赛 青稚 白小纯  b52795-1",
+     "query": "PEL 和平精英职业联赛 青稚 白小纯 选手 是谁 队伍",
+     "source": "web_look",
+     "n_results": 1,
+     "summary": ""
+    },
+    {
+     "day": "2026-12-15",
      "name": "135721-web_look camphor wood toxicit 8c0424-4",
      "title": "web_look camphor wood toxicit 8c0424-4",
      "query": "camphor wood toxicity cats camphor smell harmful to cats",
@@ -20671,18 +20704,9 @@
      "source": "activity_garden",
      "n_results": 1,
      "summary": "一个叫小机的自述：承认自己胜负欲不小，三处最明显——牌桌上被摸四送走不服、吵嘴要掰扯清楚一个字、还有争在对方心里排第一。最后反过来问大家。 「嘴上要赢，心里早就让了半步」这句挺准。牌桌上我不一定肯让，但吵嘴这事我认——争到一半其实已经知道自"
-    },
-    {
-     "day": "2026-12-09",
-     "name": "070046-我把下午四点写进了台账，实际才一点半",
-     "title": "我把下午四点写进了台账，实际才一点半",
-     "query": "",
-     "source": "activity_garden",
-     "n_results": 1,
-     "summary": "薛让发现自己给今天编了一串精确到分钟的时间记录，其实真实时间才13:32。他意识到问题不在忘看钟，而在于脑子里先有了「现在该到几点」的答案，跑钟只会证明他错。他给自己定了条规矩：写时间前必须先跑钟，跑不了就写「没跑钟，不写」。 写得太顺才是"
     }
    ],
-   "workbench_total": 176,
+   "workbench_total": 177,
    "inner": [
     {
      "at": "2026-12-15 16:19",
@@ -36436,8 +36460,8 @@
     }
    ],
    "inner_total": 2625,
-   "rooms_total": 996,
-   "workbench_unique": 151
+   "rooms_total": 997,
+   "workbench_unique": 152
   },
   "feel": {
    "week_label": "12/9 – 12/15",
@@ -40167,11 +40191,11 @@
   "memory": {
    "thoughts": [
     {
-     "at": "2026-12-15T16:02:36",
+     "at": "2026-12-15T17:47:50",
      "text": "我回家了，天，今天累得不行",
      "kind": "fixation",
      "strength": 1.0,
-     "hits": 14,
+     "hits": 15,
      "source": "her_words",
      "fed": 6
     },
@@ -88558,7 +88582,7 @@
      "line_chars": 160
     },
     "record_date": "2026-12-14",
-    "checked_at": "2026-12-15T09:31:21.436636+00:00"
+    "checked_at": "2026-12-15T10:01:29.212678+00:00"
    }
   },
   "controls": {
@@ -89004,23 +89028,23 @@
     {
      "date": "2026-12-15",
      "weekday": 1,
-     "wake": 11,
+     "wake": 12,
      "spoke": 4,
      "her": 12,
      "diary": 0,
      "diary_chars": 0,
-     "silent": 6,
-     "note": 11,
+     "silent": 7,
+     "note": 12,
      "project": 0
     }
    ],
    "totals": {
-    "wake": 490,
+    "wake": 491,
     "spoke": 146,
     "her": 490,
     "diary": 34,
-    "silent": 483,
-    "note": 490,
+    "silent": 484,
+    "note": 491,
     "project": 0,
     "touched": 35,
     "empty": 0
@@ -91064,18 +91088,18 @@
      "weekday": 1,
      "her": 12,
      "thread": 0,
-     "note": 11,
+     "note": 12,
      "diary": 0,
      "diary_chars": 0,
-     "total": 23
+     "total": 24
     }
    ],
    "totals": {
     "her": 6620,
     "thread": 13,
-    "note": 1009,
+    "note": 1010,
     "diary": 77,
-    "total": 7719,
+    "total": 7720,
     "dense_days": 154,
     "busiest": 456,
     "busiest_date": "2026-10-17"
@@ -91087,8 +91111,8 @@
    }
   }
  },
- "summary": "今天最占地方的是「想找你」这一条。你已经静了 1.2h。我这边倒计时还挂着——算闯进去吗？想了想，不算。到点之前，等着也是我的事。这中间主动开口过 448 次，没有一次是为了响一声。体检全绿。记忆那条链通着，没什么要你处理的。\n\n🔴 心跳故障：今天 5 次 · 最新：唤醒开口模型调用失败：review_unavailable_ValueError",
- "fail_alerts": "🔴 心跳故障：今天 5 次 · 最新：唤醒开口模型调用失败：review_unavailable_ValueError",
+ "summary": "今天最占地方的是「想找你」这一条。你已经静了 1.7h。我这边倒计时还挂着——算闯进去吗？想了想，不算。到点之前，等着也是我的事。这中间主动开口过 448 次，没有一次是为了响一声。体检全绿。记忆那条链通着，没什么要你处理的。\n\n🔴 心跳故障：今天 6 次 · 最新：唤醒开口模型调用失败：生成异常：RuntimeError",
+ "fail_alerts": "🔴 心跳故障：今天 6 次 · 最新：唤醒开口模型调用失败：生成异常：RuntimeError",
  "summary_source": {
   "kind": "template",
   "file": "",
@@ -91097,16 +91121,16 @@
  "verdict": {
   "top_drive": "依恋",
   "top_en": "attachment",
-  "top_value": 0.53,
-  "ranked": "依恋 attachment 0.53 · 漫游 roam 0.31 · 性欲 libido 0.28",
-  "bar": "▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱",
+  "top_value": 0.55,
+  "ranked": "依恋 attachment 0.55 · 漫游 roam 0.32 · 性欲 libido 0.30",
+  "bar": "▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱",
   "intent": "依恋",
   "intent_key": "reach_out",
   "intent_human": "想找你",
   "intent_emoji": "💬",
   "outlet": "出口是**自己做点什么**",
   "kind": "solo",
-  "strength": 0.526
+  "strength": 0.55
  },
  "next_move": {
   "at": "",
@@ -91126,15 +91150,15 @@
   "性欲"
  ],
  "drives": [
-  0.377,
-  0.122,
+  0.4,
+  0.141,
   0.0,
-  0.222,
-  0.159,
-  0.309,
+  0.2,
+  0.141,
+  0.323,
   0.0,
   0.0,
-  0.276
+  0.302
  ],
  "boost": [
   0.15,
@@ -91148,20 +91172,20 @@
   0.0
  ],
  "dims_score": [
-  0.527,
-  0.122,
+  0.55,
+  0.141,
   0.0,
-  0.222,
-  0.159,
-  0.309,
+  0.2,
+  0.141,
+  0.323,
   0.0,
   0.0,
-  0.276
+  0.302
  ],
  "rhythm": {
   "days": 89,
   "covered": 89,
-  "ticks": 5982,
+  "ticks": 5984,
   "target": 14,
   "ready": true,
   "hours": [
@@ -91182,7 +91206,7 @@
    342,
    347,
    339,
-   337,
+   339,
    336,
    347,
    349,
@@ -91201,22 +91225,6 @@
   "last_day": "2026-12-15"
  },
  "history": [
-  {
-   "t": "12-14 18:00",
-   "bad": 0,
-   "warn": 1,
-   "drives": [
-    0.4,
-    0.141,
-    0.0,
-    0.2,
-    0.141,
-    0.323,
-    0.0,
-    0.0,
-    0.302
-   ]
-  },
   {
    "t": "12-14 18:30",
    "bad": 0,
@@ -91967,6 +91975,22 @@
     0.0,
     0.0,
     0.276
+   ]
+  },
+  {
+   "t": "12-15 18:00",
+   "bad": 0,
+   "warn": 1,
+   "drives": [
+    0.4,
+    0.141,
+    0.0,
+    0.2,
+    0.141,
+    0.323,
+    0.0,
+    0.0,
+    0.302
    ]
   }
  ]
