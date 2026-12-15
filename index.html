@@ -2018,16 +2018,19 @@ body.mailViewing footer,body.mailViewing .bottom-spacer{display:none}
 .mailEnv span{display:block}
 .mailPhoto,.mailSlip,.mailTag,.mailVellum,.mailInk,.mailSleeveBack,.mailBackFold,.mailAddress,.mailSignature{position:absolute}
 .mailPhoto{left:3%;top:1.2%;width:94%;height:82%;padding:1.5%;background:#efece3;transform:rotate(-1deg);box-shadow:0 1px 3px #1d120e38}
-.mailPhoto span{width:100%;height:100%;overflow:hidden;background:#213252;position:relative}
-.mailPhoto span::before{content:"";position:absolute;inset:0;background:url('/portal-assets/xiaohua-autumn-ddd1901b1689.webp') var(--pan) 53%/135% auto;filter:grayscale(1) contrast(1.24);mix-blend-mode:luminosity;opacity:.74}
-.mailSleeveBack{inset:24% 0 0;background:#e8dfd450;border:1px solid #fffbef42;box-shadow:inset 0 -1px 1px #fff8e080}
-.mailSlip{inset:19% 2.6% 6%;background:linear-gradient(112deg,#f3f0e7,#ebe6dd);box-shadow:0 1px 4px #422b1a40,inset 0 1px 0 #fffdf5}
-.mailTag{top:-15%;height:95%;width:20%;left:6%;background:linear-gradient(125deg,#fff0, #fffbef29),var(--tag);box-shadow:0 1px 2px #52372a40;transform:rotate(var(--lean));color:#972517}
+.mailPhoto span{width:100%;overflow:hidden;position:relative}
+.mailCover,.mailPicture{display:block;width:100%;object-fit:cover;filter:saturate(.83) contrast(.96)}
+.mailCover{height:100%}
+.mailPicture{margin-top:18px;aspect-ratio:2.35;max-height:26dvh;background:#e2dbca;box-shadow:0 1px 4px #3f26191f}
+.mailPhoto span{height:30%;background:linear-gradient(135deg,#323b54,#bc967b)}
+.mailOpen.mailSelected .mailPhoto,.mailFlight .mailPhoto{transform:rotate(-1deg)}
+.mailSlip{inset:26% 2.6% 6%;background:linear-gradient(112deg,#f3f0e7,#ebe6dd);box-shadow:0 1px 4px #422b1a40,inset 0 1px 0 #fffdf5}
+.mailTag{top:-18%;height:100%;width:20%;left:6%;background:linear-gradient(125deg,#fff0, #fffbef29),var(--tag);box-shadow:0 1px 2px #52372a40;transform:rotate(var(--lean));color:#972517}
 .mailTag i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-90deg);font:italic 7.1cqw/1 'Snell Roundhand','Segoe Script','Brush Script MT',cursive;white-space:nowrap}
-.mailSignature{width:52%;left:35%;top:18%;transform:rotate(-7deg);color:#a32c29}
+.mailSignature{width:62%;left:30%;top:16%;transform:rotate(-7deg);color:#a32c29}
 .mailSignature svg{display:block;width:100%;height:auto}
 .mailAddress{top:5%;right:4%;font:500 2.15cqw/1.1 'Helvetica Neue',sans-serif;color:#443c37;letter-spacing:.06em;text-align:right}
-.mailVellum{inset:32% 0 0;background:linear-gradient(117deg,#fffdf644,#efece641 45%,#f8f5f052),linear-gradient(90deg,#ffffff1f 10%,#71645608 10.3%,transparent 10.4%,transparent 90%,#655f570f 90.2%,#fff9ef27 90.6%);border:1px solid #fff9f170;border-top-color:#fffef5be;box-shadow:0 -1px 3px #322d2614,inset 0 1px 3px #fff9ee36}
+.mailVellum{inset:36% 0 0;background:linear-gradient(117deg,#fffdf644,#efece641 45%,#f8f5f052),linear-gradient(90deg,#ffffff1f 10%,#71645608 10.3%,transparent 10.4%,transparent 90%,#655f570f 90.2%,#fff9ef27 90.6%);border:1px solid #fff9f170;border-top-color:#fffef5be;box-shadow:0 -1px 3px #322d2614,inset 0 1px 3px #fff9ee36}
 .mailEnv::after,.mailPage::after{content:"";position:absolute;pointer-events:none;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 150 150' xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23grain)' fill='white' d='M0 0h150v150H0z'/%3E%3C/svg%3E");opacity:.26;mix-blend-mode:multiply}
 .mailInk{left:31%;right:7%;bottom:14.5%;display:flex!important;justify-content:space-between;align-items:center;color:#443c38;font-variant-numeric:tabular-nums}
 .mailDate{font:400 4.65cqw/1.3 Georgia,'Times New Roman',serif;letter-spacing:.04em}
@@ -2042,7 +2045,7 @@ body.mailViewing footer,body.mailViewing .bottom-spacer{display:none}
 @media(max-height:520px){#viewMailbox .topbar{padding:12px 0 10px}#viewMailbox .tb-s{display:none}#viewMailbox .backbar{top:4px}}
 
 @media(min-width:960px){body.mailViewing .xh-scene{position:fixed;height:100dvh}body.mailViewing .xh-landscape{height:calc(100vw * 1.7619)}}
-#viewRoom .mailMini .mailSignature svg{display:block!important;stroke:none;width:100%;height:auto}
+#viewRoom .mailMini .mailSignature svg{display:block!important;stroke:currentColor;stroke-width:3.2;width:100%;height:auto}
 .mailMini .mailBackFold{display:none}
 
 html.mailReading{overflow:hidden}
@@ -5440,6 +5443,37 @@ const roomMail = (() => {
   const track = element('div','mailTrack');
   const stage = element('div','mailStage');
   const positionLabel = element('span','mailPosition');
+  const pictures = [
+    "postcard-173f31a666e1f9b7.webp",
+    "postcard-97ed33797fd2ade8.webp",
+    "postcard-f155ef317f601d94.webp",
+    "postcard-d8e7d46615d0ad0d.webp",
+    "postcard-a20a88a661990d3e.webp",
+    "postcard-07bbf8341e7d7e3b.webp",
+    "postcard-dc4ccae08aec0f9b.webp",
+    "postcard-a932a2f5ba0c2597.webp",
+    "postcard-eac8b4fb5fc5eaaf.webp",
+    "postcard-50ad413c67a55382.webp",
+    "postcard-aecbb84642df7af5.webp",
+    "postcard-43095d2664932fd5.webp",
+    "postcard-5c20cc167abca9b0.webp",
+    "postcard-393c5a40076c6529.webp",
+    "postcard-7377253fd06d7de7.webp",
+    "postcard-6b9a8e74fed005cb.webp",
+    "postcard-67b4a7a0ee8a6279.webp",
+    "postcard-48e9ebc6b8961a9f.webp"
+];
+  const focus = [40,53,56,45,51,56,72,46,54,88,50,49,50,35,58,48,50,48];
+  function photo(day,cls) {
+    const index=pictures[day?.cover]?day.cover:Math.floor(Date.parse(day?.day||'2026-12-15')/86400000)%pictures.length;
+    const img=element('img',cls);
+    img.alt='';
+    img.decoding='async';
+    img.style.objectPosition='50% '+focus[index]+'%';
+    img.addEventListener('error',()=>img.remove(),{once:true});
+    img.src='/portal-assets/'+pictures[index];
+    return img;
+  }
   const stamps = ['#c8d9e1','#d1d8c8','#efd0bb','#f1e1c5','#f2dba7'];
   const weekdays = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
   let step=1, height=1, turn=0, chosen='', wrap=false, pendingFrame=0, settle=0, drag=null;
@@ -5454,15 +5488,17 @@ const roomMail = (() => {
     const date=new Date((day?.day||'2026-12-14')+'T12:00:00+08:00');
     const weekday=date.getUTCDay();
     env.style.setProperty('--tag',stamps[date.getUTCDate()%stamps.length]);
-    env.style.setProperty('--pan',(32+date.getUTCDate()*7%30)+'%');
+
     env.style.setProperty('--lean',(-5+date.getUTCDate()%6)+'deg');
     env.innerHTML=`
       <span class="mailPhoto"><span></span></span>
       <span class="mailSleeveBack"></span>
       <span class="mailSlip">
-        <span class="mailAddress">FOR YOU<br>FROM XIAOHUA</span>
-        <span class="mailSignature">
-          <svg viewBox="0 0 250 100" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+        <span class="mailAddress">FROM XIAOHUA</span>
+        <span class="mailSignature" aria-label="To Sherry">
+          <svg viewBox="-96 0 346 100" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+            <title>To Sherry</title>
+            <path d="M-91 25C-93 12 -63 19 -33 11Q-21 8 -19 11M-56 18Q-63 32 -70 61C-74 80 -62 62 -57 58M-35 45C-50 42 -57 76 -41 66C-26 58 -30 39 -36 45C-42 54 -25 55 -17 48"/>
             <path d="M65 28C104 -9 23 10 24 34C25 48 85 50 65 68C45 85 -16 78 10 59Q25 49 47 52"/>
             <path d="M61 58C88 43 108 -3 92 9Q81 16 72 69Q92 39 90 55Q84 77 112 57C132 38 104 42 104 58C104 78 143 44 134 41S132 50 146 48C126 87 168 45 162 42S150 52 174 47C161 78 179 63 195 46C182 70 197 71 216 45C211 65 179 117 179 91C179 76 215 73 241 55"/>
           </svg>
@@ -5475,6 +5511,7 @@ const roomMail = (() => {
        <path d="M1 2L146 93Q160 101 174 93L319 2" stroke="#8d796578" stroke-width="1.3"/>
        <path d="M1 3L146 95Q160 103 174 95L319 3" stroke="#ffffff90" stroke-width="2"/>
       </svg></span>`;
+    env.querySelector('.mailPhoto span').append(photo(day,'mailCover'));
     env.querySelector('.mailTag i').textContent=weekdays[weekday];
     env.querySelector('.mailDate').textContent=day?.day.replaceAll('-',' . ')||'';
     env.querySelector('small').textContent=day?day.count+' 则':'';
@@ -5484,9 +5521,12 @@ const roomMail = (() => {
   function updateTile() {
     const button=document.querySelector('#viewRoom .mailTile');
     if(!button) return;
-    if(!button.querySelector('.mailMini')) {
+    const key=days?.[0]?.cover ?? '';
+    if(button.querySelector('.mailMini')?.dataset.picture!==String(key)) {
+      button.querySelector('.mailMini')?.remove();
       const mini=element('span','mailMini');
-      mini.append(envelope(null));
+      mini.dataset.picture=String(key);
+      mini.append(envelope(days?.[0]));
       button.prepend(mini);
     }
   }
@@ -5498,7 +5538,7 @@ const roomMail = (() => {
   function updateEnvelope(button,day) {
     button.querySelector('.mailEnv').classList.toggle('is-new',!!day.unread);
     button.querySelector('small').textContent=day.count+' 则';
-    button.setAttribute('aria-label',label(day)+'，'+day.count+' 则留言，'+(day.unread?'未读':'已读'));
+    button.setAttribute('aria-label','To Sherry，'+label(day)+'，'+day.count+' 则留言，'+(day.unread?'未读':'已读'));
   }
 
   function select(index,instant=false) {
@@ -5742,6 +5782,7 @@ const roomMail = (() => {
         await present(current,await loadDay(day));
       });
     } else {
+      scroll.append(photo(day,'mailPicture'));
       for(const item of letters) {
         const entry = element('article','mailEntry');
         const at = new Date(item.at*1000);
