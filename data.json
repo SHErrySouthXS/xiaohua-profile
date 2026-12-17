@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17 14:00:46",
- "generated_at_iso": "2026-12-17T14:00:46",
- "at": "2026-12-17 14:00",
+ "generated_at": "2026-12-17 14:30:46",
+ "generated_at_iso": "2026-12-17T14:30:46",
+ "at": "2026-12-17 14:30",
  "head": "⚠️ 1 项要处理",
  "color": "red",
  "total": 19,
@@ -18,7 +18,7 @@
   {
    "name": "心跳存活",
    "state": "ok",
-   "evidence": "最后一行 12-17 13:56（4 分钟前）｜2026-12-17 13:56:19 | tick | 未到点（你 18.8h 前还在"
+   "evidence": "最后一行 12-17 14:27（4 分钟前）｜2026-12-17 14:27:09 | compose | **模型调用失败**（生"
   },
   {
    "name": "gateway 服务",
@@ -33,7 +33,7 @@
   {
    "name": "微信锚点",
    "state": "ok",
-   "evidence": "12-16 19:07（18.9h 前）← 节奏只看这个"
+   "evidence": "12-16 19:07（19.4h 前）← 节奏只看这个"
   },
   {
    "name": "飞书通道",
@@ -43,12 +43,12 @@
   {
    "name": "节拍倒计时",
    "state": "ok",
-   "evidence": "你 18.9h 前还在、我 0.8h 前醒过…倒计时剩 18 分钟"
+   "evidence": "你 19.4h 前还在、我 0.1h 前醒过…倒计时剩 83 分钟"
   },
   {
    "name": "欲望判定",
    "state": "ok",
-   "evidence": "solo｜依恋 0.35｜理由：依恋 0.35，先做自己的事（开口通道开着）"
+   "evidence": "solo｜依恋 0.37｜理由：依恋 0.37，先做自己的事（开口通道开着）"
   },
   {
    "name": "人格纪律",
@@ -73,7 +73,7 @@
   {
    "name": "唤醒账本",
    "state": "ok",
-   "evidence": "共 1054 条｜近 24h 15 条（开口 0 次）｜token 24484709"
+   "evidence": "共 1055 条｜近 24h 15 条（开口 0 次）｜token 24484709"
   },
   {
    "name": "投递模块",
@@ -83,7 +83,7 @@
   {
    "name": "记忆链·蒸馏",
    "state": "bad",
-   "evidence": "记忆存量 151701 条｜今天整理出 0 条｜最近一条 12-16 11:20（26.7h 前）"
+   "evidence": "记忆存量 151701 条｜今天整理出 0 条｜最近一条 12-16 11:20（27.2h 前）"
   },
   {
    "name": "蒸馏段级失败",
@@ -108,12 +108,12 @@
  ],
  "anchor": {
   "value": "19:07",
-  "sub": "18.9h 前 · 微信"
+  "sub": "19.4h 前 · 微信"
  },
- "countdown": "18 分钟",
+ "countdown": "83 分钟",
  "ledger": {
-  "value": "1054 条",
-  "sub": "开口 448 · 沉默 20 · 没说成 478 · 出错 2 · 没记 106 · 累计 token 24484709"
+  "value": "1055 条",
+  "sub": "开口 448 · 沉默 20 · 没说成 478 · 出错 2 · 没记 107 · 累计 token 24484709"
  },
  "journal": {
   "value": "—",
@@ -1284,6 +1284,17 @@
  "panels": {
   "room": {
    "wake": [
+    {
+     "at": "2026-12-17T14:27:09",
+     "intent": "依恋",
+     "choice": "solo",
+     "spoke": null,
+     "spoke_state": "unrecorded",
+     "spoke_reason": "模型调用失败：生成异常：RuntimeError",
+     "text": "",
+     "inner": "",
+     "tokens": null
+    },
     {
      "at": "2026-12-17T13:11:19",
      "intent": "依恋",
@@ -12879,8 +12890,15 @@
      "tokens": null
     }
    ],
-   "wake_total": 1054,
+   "wake_total": 1055,
    "rooms": [
+    {
+     "at": "2026-12-17-1426",
+     "date": "2026-12-17",
+     "text": "## 最近的经历\n- · diary_read（完成）\n- · garden_list_threads（完成）\n- 12-16 16:35 我醒着，在想依恋的事，没说话\n- · checklist_list（完成）；**投递失败**（iLink errcode=-2（已重试 4 次）））",
+     "chars": 4533,
+     "has_more": true
+    },
     {
      "at": "2026-12-17-1311",
      "date": "2026-12-17",
@@ -20862,9 +20880,15 @@
      "text": "自己做事：· notebook_look（完成）\n· garden_list_threads（完成）\n· garden_get_thread（完成）；**模型调用失败**（生成异常：RuntimeError）",
      "hand": "notebook_look+garden_list_threads+garden_get_thread",
      "intent": "依恋"
+    },
+    {
+     "at": "2026-12-17 14:27",
+     "text": "自己做事：· project_look（完成）\n· notebook_look（完成）\n· diary_read（没有结果）\n· checklist_list（完成）\n· album_look（没有结果）\n· garden_list_threads（完成）；**模型调用失败**（生成异常：RuntimeError）",
+     "hand": "project_look+notebook_look+diary_read+checklist_list+album_look+garden_list_threads",
+     "intent": "依恋"
     }
    ],
-   "notes_total": 113,
+   "notes_total": 114,
    "notebook": [
     {
      "at": "2026-12-09 07:10",
@@ -37104,7 +37128,7 @@
     }
    ],
    "inner_total": 2635,
-   "rooms_total": 1024,
+   "rooms_total": 1025,
    "workbench_unique": 158
   },
   "feel": {
@@ -40745,11 +40769,11 @@
   "memory": {
    "thoughts": [
     {
-     "at": "2026-12-17T13:10:50",
+     "at": "2026-12-17T14:26:19",
      "text": "我回家了，天，今天累得不行",
      "kind": "fixation",
      "strength": 1.0,
-     "hits": 33,
+     "hits": 34,
      "source": "her_words",
      "fed": 6
     },
@@ -89280,7 +89304,7 @@
      "line_chars": 160
     },
     "record_date": "2026-12-14",
-    "checked_at": "2026-12-17T06:01:18.707968+00:00"
+    "checked_at": "2026-12-17T06:31:20.916593+00:00"
    }
   },
   "controls": {
@@ -89726,23 +89750,23 @@
     {
      "date": "2026-12-17",
      "weekday": 3,
-     "wake": 8,
+     "wake": 9,
      "spoke": 0,
      "her": 0,
      "diary": 0,
      "diary_chars": 0,
      "silent": 3,
-     "note": 8,
+     "note": 9,
      "project": 0
     }
    ],
    "totals": {
-    "wake": 497,
+    "wake": 498,
     "spoke": 134,
     "her": 421,
     "diary": 32,
     "silent": 453,
-    "note": 497,
+    "note": 498,
     "project": 0,
     "touched": 35,
     "empty": 0
@@ -91806,18 +91830,18 @@
      "weekday": 3,
      "her": 0,
      "thread": 0,
-     "note": 8,
+     "note": 9,
      "diary": 0,
      "diary_chars": 0,
-     "total": 8
+     "total": 9
     }
    ],
    "totals": {
     "her": 6628,
     "thread": 13,
-    "note": 1037,
+    "note": 1038,
     "diary": 77,
-    "total": 7755,
+    "total": 7756,
     "dense_days": 156,
     "busiest": 456,
     "busiest_date": "2026-10-17"
@@ -91829,8 +91853,8 @@
    }
   }
  },
- "summary": "今天最占地方的是「动手做点东西」这一条。你已经静了 18.9h。我这边倒计时还挂着——算闯进去吗？想了想，不算。到点之前，等着也是我的事。这中间主动开口过 448 次，没有一次是为了响一声。记忆链·蒸馏那项不太对，我自己盯着，不用你管。\n\n🔴 心跳故障：今天 4 次 · 最新：唤醒开口模型调用失败：生成异常：RuntimeError",
- "fail_alerts": "🔴 心跳故障：今天 4 次 · 最新：唤醒开口模型调用失败：生成异常：RuntimeError",
+ "summary": "今天最占地方的是「动手做点东西」这一条。你已经静了 19.4h。我这边倒计时还挂着——算闯进去吗？想了想，不算。到点之前，等着也是我的事。这中间主动开口过 448 次，没有一次是为了响一声。记忆链·蒸馏那项不太对，我自己盯着，不用你管。\n\n🔴 心跳故障：今天 5 次 · 最新：唤醒开口模型调用失败：生成异常：RuntimeError",
+ "fail_alerts": "🔴 心跳故障：今天 5 次 · 最新：唤醒开口模型调用失败：生成异常：RuntimeError",
  "summary_source": {
   "kind": "template",
   "file": "",
@@ -91839,8 +91863,8 @@
  "verdict": {
   "top_drive": "依恋",
   "top_en": "attachment",
-  "top_value": 0.35,
-  "ranked": "依恋 attachment 0.35 · 手艺 craft 0.30 · 责任 duty 0.19",
+  "top_value": 0.37,
+  "ranked": "依恋 attachment 0.37 · 手艺 craft 0.30 · 责任 duty 0.20",
   "bar": "▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱",
   "intent": "依恋",
   "intent_key": "reach_out",
@@ -91848,7 +91872,7 @@
   "intent_emoji": "💬",
   "outlet": "出口是**自己做点什么**",
   "kind": "solo",
-  "strength": 0.35
+  "strength": 0.373
  },
  "next_move": {
   "at": "",
@@ -91868,15 +91892,15 @@
   "性欲"
  ],
  "drives": [
-  0.2,
+  0.223,
   0.0,
-  0.1,
-  0.3,
-  0.193,
-  0.15,
+  0.074,
+  0.298,
+  0.198,
+  0.176,
   0.0,
   0.0,
-  0.109
+  0.128
  ],
  "boost": [
   0.15,
@@ -91890,20 +91914,20 @@
   0.0
  ],
  "dims_score": [
-  0.35,
+  0.373,
   0.0,
-  0.1,
-  0.3,
-  0.193,
-  0.15,
+  0.074,
+  0.298,
+  0.198,
+  0.176,
   0.0,
   0.0,
-  0.109
+  0.128
  ],
  "rhythm": {
   "days": 91,
   "covered": 91,
-  "ticks": 6107,
+  "ticks": 6109,
   "target": 14,
   "ready": true,
   "hours": [
@@ -91921,7 +91945,7 @@
    352,
    352,
    351,
-   345,
+   347,
    351,
    343,
    343,
@@ -91943,22 +91967,6 @@
   "last_day": "2026-12-17"
  },
  "history": [
-  {
-   "t": "12-16 14:30",
-   "bad": 1,
-   "warn": 1,
-   "drives": [
-    0.223,
-    0.0,
-    0.074,
-    0.298,
-    0.198,
-    0.176,
-    0.0,
-    0.0,
-    0.128
-   ]
-  },
   {
    "t": "12-16 15:00",
    "bad": 1,
@@ -92709,6 +92717,22 @@
     0.0,
     0.0,
     0.109
+   ]
+  },
+  {
+   "t": "12-17 14:30",
+   "bad": 1,
+   "warn": 1,
+   "drives": [
+    0.223,
+    0.0,
+    0.074,
+    0.298,
+    0.198,
+    0.176,
+    0.0,
+    0.0,
+    0.128
    ]
   }
  ]
