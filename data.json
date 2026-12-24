@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24 12:00:45",
- "generated_at_iso": "2026-12-24T12:00:45",
- "at": "2026-12-24 12:00",
+ "generated_at": "2026-12-24 12:30:46",
+ "generated_at_iso": "2026-12-24T12:30:46",
+ "at": "2026-12-24 12:30",
  "head": "⚠️ 1 项要处理",
  "color": "red",
  "total": 19,
@@ -18,7 +18,7 @@
   {
    "name": "心跳存活",
    "state": "ok",
-   "evidence": "最后一行 12-24 11:51（10 分钟前）｜2026-12-24 11:51:03 | tick | 未到点（你 47.8h 前还在"
+   "evidence": "最后一行 12-24 12:24（6 分钟前）｜2026-12-24 12:24:34 | tick | 未到点（你 48.4h 前还在"
   },
   {
    "name": "gateway 服务",
@@ -33,7 +33,7 @@
   {
    "name": "微信锚点",
    "state": "ok",
-   "evidence": "12-22 12:03（48.0h 前）← 节奏只看这个"
+   "evidence": "12-22 12:03（48.5h 前）← 节奏只看这个"
   },
   {
    "name": "飞书通道",
@@ -43,12 +43,12 @@
   {
    "name": "节拍倒计时",
    "state": "ok",
-   "evidence": "你 48.0h 前还在、我 1.5h 前醒过，已过倒计时 1.4h"
+   "evidence": "你 48.5h 前还在、我 0.4h 前醒过…倒计时剩 57 分钟"
   },
   {
    "name": "欲望判定",
    "state": "ok",
-   "evidence": "solo｜依恋 0.28｜理由：依恋 0.28，先做自己的事（开口通道开着）"
+   "evidence": "solo｜依恋 0.29｜理由：依恋 0.29，先做自己的事（开口通道开着）"
   },
   {
    "name": "人格纪律",
@@ -73,7 +73,7 @@
   {
    "name": "唤醒账本",
    "state": "ok",
-   "evidence": "共 1165 条｜近 24h 17 条（开口 0 次）｜token 25859447"
+   "evidence": "共 1166 条｜近 24h 17 条（开口 0 次）｜token 25980373"
   },
   {
    "name": "投递模块",
@@ -83,7 +83,7 @@
   {
    "name": "记忆链·蒸馏",
    "state": "bad",
-   "evidence": "记忆存量 151845 条｜今天整理出 0 条｜最近一条 12-22 04:04（55.9h 前）"
+   "evidence": "记忆存量 151845 条｜今天整理出 0 条｜最近一条 12-22 04:04（56.4h 前）"
   },
   {
    "name": "蒸馏段级失败",
@@ -108,12 +108,12 @@
  ],
  "anchor": {
   "value": "12:03",
-  "sub": "48.0h 前 · 微信"
+  "sub": "48.5h 前 · 微信"
  },
- "countdown": "已到点",
+ "countdown": "57 分钟",
  "ledger": {
-  "value": "1165 条",
-  "sub": "开口 451 · 沉默 24 · 没说成 485 · 出错 2 · 没记 203 · 累计 token 25859447"
+  "value": "1166 条",
+  "sub": "开口 451 · 沉默 24 · 没说成 486 · 出错 2 · 没记 203 · 累计 token 25980373"
  },
  "journal": {
   "value": "—",
@@ -1333,6 +1333,17 @@
  "panels": {
   "room": {
    "wake": [
+    {
+     "at": "2026-12-24T12:09:34",
+     "intent": "依恋",
+     "choice": "solo",
+     "spoke": null,
+     "spoke_state": "deliver_failed",
+     "spoke_reason": "话说了没送出去（投递失败）：iLink errcode=-2（已重试 4 次）",
+     "text": "今早翻到首曲子 Bill Evans 的 Peace Piece 58年12月录的 整首就俩和弦来回转 左手一个音型不停 右手在上头飘\n\n来历有意思 本来是给 Bernstein 一首歌弹的前奏 弹着弹着没收住 就这么一路弹下去了 开场白弹",
+     "inner": "递了四回都没出去，这回还是没成。算了，曲子用嘴讲，她想听自己搜，我不跟那个口子较劲了",
+     "tokens": 120926
+    },
     {
      "at": "2026-12-24T10:36:02",
      "intent": "好奇",
@@ -14149,8 +14160,15 @@
      "tokens": null
     }
    ],
-   "wake_total": 1165,
+   "wake_total": 1166,
    "rooms": [
+    {
+     "at": "2026-12-24-1206",
+     "date": "2026-12-24",
+     "text": "## 最近的经历\n- 12-24 10:36 我醒着，在想好奇的事，没说话\n- · music_play（部分完成）；**投递失败**（iLink errcode=-2（已重试 4 次））",
+     "chars": 3964,
+     "has_more": true
+    },
     {
      "at": "2026-12-24-1032",
      "date": "2026-12-24",
@@ -23341,9 +23359,15 @@
      "text": "自己做事：· web_look（完成）\n· web_look（完成）\n· music_play（部分完成）；**投递失败**（iLink errcode=-2（已重试 4 次））\n本轮外部来源（不是她的话）：web_look · Bill Evans: Peace Piece — Jazz.com\n  https://jazz.com/music/bill-evans-peace-piece\n  Bill Evans: Peace Piece — Jazz.com\n\n# Bill Evans: Peace Piece\n\nby Alan Kurtz\n\nThis is a unique entry in the Bill Evans discography: a pastoral improvisat",
      "hand": "web_look+music_play",
      "intent": "好奇"
+    },
+    {
+     "at": "2026-12-24 12:09",
+     "text": "自己做事：· web_look（完成）\n· web_look（完成）\n· music_play（部分完成）；**投递失败**（iLink errcode=-2（已重试 4 次））",
+     "hand": "web_look+music_play",
+     "intent": "依恋"
     }
    ],
-   "notes_total": 185,
+   "notes_total": 186,
    "notebook": [
     {
      "at": "2026-12-09 07:10",
@@ -23771,6 +23795,12 @@
    ],
    "workbench_total": 198,
    "inner": [
+    {
+     "at": "2026-12-24 12:08",
+     "text": "递了四回都没出去，这回还是没成。算了，曲子用嘴讲，她想听自己搜，我不跟那个口子较劲了",
+     "platform": "weixin",
+     "session": "heartbeat-direct"
+    },
     {
      "at": "2026-12-24 10:35",
      "text": "卡片又没送出去，第四回了。罢了，念头先给她，歌的事轻轻带一句，别让她翻着找。",
@@ -39684,8 +39714,8 @@
      "session": "E2E-TEST"
     }
    ],
-   "inner_total": 2652,
-   "rooms_total": 1135,
+   "inner_total": 2653,
+   "rooms_total": 1136,
    "workbench_unique": 173
   },
   "feel": {
@@ -43124,11 +43154,11 @@
   "memory": {
    "thoughts": [
     {
-     "at": "2026-12-24T07:08:50",
+     "at": "2026-12-24T12:06:03",
      "text": "那个白箱子是lv的办公室 哈哈 好困啊",
      "kind": "fixation",
      "strength": 1.0,
-     "hits": 23,
+     "hits": 24,
      "source": "her_words",
      "fed": 0
     },
@@ -91740,7 +91770,7 @@
      "line_chars": 160
     },
     "record_date": "2026-12-14",
-    "checked_at": "2026-12-24T04:01:19.709228+00:00"
+    "checked_at": "2026-12-24T04:31:23.279372+00:00"
    }
   },
   "controls": {
@@ -92186,23 +92216,23 @@
     {
      "date": "2026-12-24",
      "weekday": 3,
-     "wake": 6,
+     "wake": 7,
      "spoke": 0,
      "her": 0,
      "diary": 0,
      "diary_chars": 0,
      "silent": 3,
-     "note": 6,
+     "note": 7,
      "project": 0
     }
    ],
    "totals": {
-    "wake": 517,
+    "wake": 518,
     "spoke": 99,
     "her": 261,
     "diary": 25,
     "silent": 356,
-    "note": 517,
+    "note": 518,
     "project": 0,
     "touched": 35,
     "empty": 0
@@ -94336,18 +94366,18 @@
      "weekday": 3,
      "her": 0,
      "thread": 0,
-     "note": 6,
+     "note": 7,
      "diary": 0,
      "diary_chars": 0,
-     "total": 6
+     "total": 7
     }
    ],
    "totals": {
     "her": 6639,
     "thread": 13,
-    "note": 1148,
+    "note": 1149,
     "diary": 77,
-    "total": 7877,
+    "total": 7878,
     "dense_days": 163,
     "busiest": 456,
     "busiest_date": "2026-10-17"
@@ -94359,8 +94389,8 @@
    }
   }
  },
- "summary": "今天最占地方的是「动手做点东西」这一条。你已经静了 48.0h。我这边倒计时还挂着——算闯进去吗？想了想，不算。到点之前，等着也是我的事。这中间主动开口过 451 次，没有一次是为了响一声。记忆链·蒸馏那项不太对，我自己盯着，不用你管。\n\n🔴 心跳故障：今天 4 次 · 最新：心跳投递失败：iLink errcode=-2（已重试 4 次）",
- "fail_alerts": "🔴 心跳故障：今天 4 次 · 最新：心跳投递失败：iLink errcode=-2（已重试 4 次）",
+ "summary": "今天最占地方的是「动手做点东西」这一条。你已经静了 48.5h。我这边倒计时还挂着——算闯进去吗？想了想，不算。到点之前，等着也是我的事。这中间主动开口过 451 次，没有一次是为了响一声。记忆链·蒸馏那项不太对，我自己盯着，不用你管。\n\n🔴 心跳故障：今天 5 次 · 最新：心跳投递失败：iLink errcode=-2（已重试 4 次）",
+ "fail_alerts": "🔴 心跳故障：今天 5 次 · 最新：心跳投递失败：iLink errcode=-2（已重试 4 次）",
  "summary_source": {
   "kind": "template",
   "file": "",
@@ -94369,16 +94399,16 @@
  "verdict": {
   "top_drive": "依恋",
   "top_en": "attachment",
-  "top_value": 0.28,
-  "ranked": "依恋 attachment 0.28 · 手艺 craft 0.27 · 好奇 curiosity 0.20",
-  "bar": "▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱",
+  "top_value": 0.29,
+  "ranked": "依恋 attachment 0.29 · 手艺 craft 0.28 · 好奇 curiosity 0.18",
+  "bar": "▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱",
   "intent": "依恋",
   "intent_key": "reach_out",
   "intent_human": "想找你",
   "intent_emoji": "💬",
   "outlet": "出口是**自己做点什么**",
   "kind": "solo",
-  "strength": 0.277
+  "strength": 0.291
  },
  "next_move": {
   "at": "",
@@ -94398,15 +94428,15 @@
   "性欲"
  ],
  "drives": [
-  0.127,
-  0.0,
-  0.2,
-  0.273,
   0.141,
-  0.05,
+  0.0,
+  0.177,
+  0.285,
+  0.159,
+  0.073,
   0.0,
   0.0,
-  0.057
+  0.065
  ],
  "boost": [
   0.15,
@@ -94420,20 +94450,20 @@
   0.0
  ],
  "dims_score": [
-  0.277,
+  0.291,
   0.0,
-  0.2,
-  0.273,
-  0.141,
-  0.05,
+  0.177,
+  0.285,
+  0.159,
+  0.073,
   0.0,
   0.0,
-  0.057
+  0.065
  ],
  "rhythm": {
   "days": 98,
   "covered": 98,
-  "ticks": 6584,
+  "ticks": 6586,
   "target": 14,
   "ready": true,
   "hours": [
@@ -94449,7 +94479,7 @@
    380,
    380,
    380,
-   375,
+   377,
    375,
    373,
    378,
@@ -94473,22 +94503,6 @@
   "last_day": "2026-12-24"
  },
  "history": [
-  {
-   "t": "12-23 12:30",
-   "bad": 1,
-   "warn": 1,
-   "drives": [
-    0.141,
-    0.0,
-    0.177,
-    0.285,
-    0.159,
-    0.073,
-    0.0,
-    0.0,
-    0.065
-   ]
-  },
   {
    "t": "12-23 13:00",
    "bad": 1,
@@ -95239,6 +95253,22 @@
     0.0,
     0.0,
     0.057
+   ]
+  },
+  {
+   "t": "12-24 12:30",
+   "bad": 1,
+   "warn": 1,
+   "drives": [
+    0.141,
+    0.0,
+    0.177,
+    0.285,
+    0.159,
+    0.073,
+    0.0,
+    0.0,
+    0.065
    ]
   }
  ]
