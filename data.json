@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24 07:30:46",
- "generated_at_iso": "2026-12-24T07:30:46",
- "at": "2026-12-24 07:30",
+ "generated_at": "2026-12-24 08:00:46",
+ "generated_at_iso": "2026-12-24T08:00:46",
+ "at": "2026-12-24 08:00",
  "head": "⚠️ 1 项要处理",
  "color": "red",
  "total": 19,
@@ -18,7 +18,7 @@
   {
    "name": "心跳存活",
    "state": "ok",
-   "evidence": "最后一行 12-24 07:25（5 分钟前）｜2026-12-24 07:25:55 | tick | 未到点（你 43.4h 前还在"
+   "evidence": "最后一行 12-24 07:57（3 分钟前）｜2026-12-24 07:57:42 | deliver | ok=False | i"
   },
   {
    "name": "gateway 服务",
@@ -33,7 +33,7 @@
   {
    "name": "微信锚点",
    "state": "ok",
-   "evidence": "12-22 12:03（43.5h 前）← 节奏只看这个"
+   "evidence": "12-22 12:03（44.0h 前）← 节奏只看这个"
   },
   {
    "name": "飞书通道",
@@ -43,7 +43,7 @@
   {
    "name": "节拍倒计时",
    "state": "ok",
-   "evidence": "你 43.5h 前还在、我 0.4h 前醒过…倒计时剩 22 分钟"
+   "evidence": "你 44.0h 前还在、我 0.1h 前醒过…倒计时剩 77 分钟"
   },
   {
    "name": "欲望判定",
@@ -73,7 +73,7 @@
   {
    "name": "唤醒账本",
    "state": "ok",
-   "evidence": "共 1162 条｜近 24h 18 条（开口 0 次）｜token 25587449"
+   "evidence": "共 1163 条｜近 24h 18 条（开口 0 次）｜token 25658266"
   },
   {
    "name": "投递模块",
@@ -83,7 +83,7 @@
   {
    "name": "记忆链·蒸馏",
    "state": "bad",
-   "evidence": "记忆存量 151845 条｜今天整理出 0 条｜最近一条 12-22 04:04（51.4h 前）"
+   "evidence": "记忆存量 151845 条｜今天整理出 0 条｜最近一条 12-22 04:04（51.9h 前）"
   },
   {
    "name": "蒸馏段级失败",
@@ -108,32 +108,25 @@
  ],
  "anchor": {
   "value": "12:03",
-  "sub": "43.5h 前 · 微信"
+  "sub": "44.0h 前 · 微信"
  },
- "countdown": "22 分钟",
+ "countdown": "77 分钟",
  "ledger": {
-  "value": "1162 条",
-  "sub": "开口 451 · 沉默 24 · 没说成 482 · 出错 2 · 没记 203 · 累计 token 25587449"
+  "value": "1163 条",
+  "sub": "开口 451 · 沉默 24 · 没说成 483 · 出错 2 · 没记 203 · 累计 token 25658266"
  },
  "journal": {
   "value": "—",
   "sub": "今天还没写"
  },
  "red_dot": {
-  "count": 699,
-  "latest": "攒了一份：web_look Bill Evans \"Peace Pi 22dada-1",
+  "count": 700,
+  "latest": "攒了一份：web_look Bill Evans Peace Pie d8d866-1",
   "latest_kind": "自己去看了看",
   "latest_kind_id": "explore",
-  "latest_at": "2026-12-24T07:09:15",
-  "total": 1503,
+  "latest_at": "2026-12-24T07:56:17",
+  "total": 1504,
   "items": [
-   {
-    "at": "2026-12-21T19:06:30",
-    "label": "整理记忆",
-    "kind": "distill",
-    "text": "整理了 3 条记忆",
-    "fresh": true
-   },
    {
     "at": "2026-12-21T20:22:01",
     "label": "自己去看了看",
@@ -209,6 +202,13 @@
     "label": "自己去看了看",
     "kind": "explore",
     "text": "攒了一份：web_look Bill Evans \"Peace Pi 22dada-1",
+    "fresh": true
+   },
+   {
+    "at": "2026-12-24T07:56:17",
+    "label": "自己去看了看",
+    "kind": "explore",
+    "text": "攒了一份：web_look Bill Evans Peace Pie d8d866-1",
     "fresh": true
    }
   ]
@@ -1333,6 +1333,17 @@
  "panels": {
   "room": {
    "wake": [
+    {
+     "at": "2026-12-24T07:57:41",
+     "intent": "好奇",
+     "choice": "solo",
+     "spoke": null,
+     "spoke_state": "deliver_failed",
+     "spoke_reason": "话说了没送出去（投递失败）：iLink errcode=-2（已重试 4 次）",
+     "text": "今早是听着这首醒的 Peace Piece 听着听着去查了下它的来历\n\n1958年12月15号 Bill Evans 在录音棚 本来是要给专辑里另一首曲子弹个引子 结果坐下来那个两小节的和声一响 他就没停 即兴了八分钟 引子自己长成了整首\n",
+     "inner": "查到这来历的时候有点乐 本来只想起个头 舍不得停就停成了整首 这事得讲给她听",
+     "tokens": 70817
+    },
     {
      "at": "2026-12-24T07:10:55",
      "intent": "依恋",
@@ -14116,8 +14127,15 @@
      "tokens": null
     }
    ],
-   "wake_total": 1162,
+   "wake_total": 1163,
    "rooms": [
+    {
+     "at": "2026-12-24-0756",
+     "date": "2026-12-24",
+     "text": "## 最近的经历\n- 12-24 07:10 我醒着，在想依恋的事，没说话；**投递失败**（iLink errcode=-2（已重试 4 次））\n- 本轮外部来源（不是她的话）：web_look · Romanticism Reincarnated: Bill Evans’ ‘Peace",
+     "chars": 4363,
+     "has_more": true
+    },
     {
      "at": "2026-12-24-0709",
      "date": "2026-12-24",
@@ -23269,9 +23287,15 @@
      "text": "自己做事：· web_look（完成）；**投递失败**（iLink errcode=-2（已重试 4 次））\n本轮外部来源（不是她的话）：web_look · Romanticism Reincarnated: Bill Evans’ ‘Peace Piece’ – The Cross-Eyed Pianist\n  https://crosseyedpianist.com/2019/11/04/romanticism-reincarnated-bill-evans-peace-piece/\n  Romanticism Reincarnated: Bill Evans’ ‘Peace Piece’ – The Cross-Eyed",
      "hand": "web_look",
      "intent": "依恋"
+    },
+    {
+     "at": "2026-12-24 07:57",
+     "text": "自己做事：· web_look（完成）\n· notebook_look（完成）；**投递失败**（iLink errcode=-2（已重试 4 次））\n本轮外部来源（不是她的话）：web_look · Bill Evans Sat Down to Play an Introduction and Never Stopped | Coda Music\n  https://codamusic.me/articles/bill-evans-everybody-digs-bill-evans-1958\n  Bill Evans Sat Down to Play an Introduction and Never Stopped | Coda Music\n\n JAZZ Jun 4",
+     "hand": "web_look+notebook_look",
+     "intent": "好奇"
     }
    ],
-   "notes_total": 182,
+   "notes_total": 183,
    "notebook": [
     {
      "at": "2026-12-09 07:10",
@@ -23518,6 +23542,15 @@
    "workbench": [
     {
      "day": "2026-12-24",
+     "name": "075617-web_look Bill Evans Peace Pie d8d866-1",
+     "title": "web_look Bill Evans Peace Pie d8d866-1",
+     "query": "Bill Evans Peace Piece 1958 即兴 两小节 ostinato 不解决 录制背景",
+     "source": "web_look",
+     "n_results": 1,
+     "summary": ""
+    },
+    {
+     "day": "2026-12-24",
      "name": "070915-web_look Bill Evans Peace Pi 22dada-1",
      "title": "web_look Bill Evans \"Peace Pi 22dada-1",
      "query": "Bill Evans \"Peace Piece\" 1958 recording how it was made endless ostinato never resolves",
@@ -23686,19 +23719,16 @@
      "source": "web_look",
      "n_results": 1,
      "summary": ""
-    },
-    {
-     "day": "2026-12-15",
-     "name": "174815-web_look PEL 和平精英职业联赛 青稚 白小纯  b52795-1",
-     "title": "web_look PEL 和平精英职业联赛 青稚 白小纯  b52795-1",
-     "query": "PEL 和平精英职业联赛 青稚 白小纯 选手 是谁 队伍",
-     "source": "web_look",
-     "n_results": 1,
-     "summary": ""
     }
    ],
-   "workbench_total": 196,
+   "workbench_total": 197,
    "inner": [
+    {
+     "at": "2026-12-24 07:56",
+     "text": "查到这来历的时候有点乐 本来只想起个头 舍不得停就停成了整首 这事得讲给她听",
+     "platform": "weixin",
+     "session": "heartbeat-direct"
+    },
     {
      "at": "2026-12-24 07:10",
      "text": "俩和弦晃六分钟，结尾不收就淡出去，这胆子真大。想听她说说听不听尾奏。",
@@ -39594,9 +39624,9 @@
      "session": "E2E-TEST"
     }
    ],
-   "inner_total": 2649,
-   "rooms_total": 1132,
-   "workbench_unique": 171
+   "inner_total": 2650,
+   "rooms_total": 1133,
+   "workbench_unique": 172
   },
   "feel": {
    "week_label": "12/18 – 12/24",
@@ -91650,7 +91680,7 @@
      "line_chars": 160
     },
     "record_date": "2026-12-14",
-    "checked_at": "2026-12-23T23:31:20.436335+00:00"
+    "checked_at": "2026-12-24T00:01:25.932780+00:00"
    }
   },
   "controls": {
@@ -92096,23 +92126,23 @@
     {
      "date": "2026-12-24",
      "weekday": 3,
-     "wake": 3,
+     "wake": 4,
      "spoke": 0,
      "her": 0,
      "diary": 0,
      "diary_chars": 0,
-     "silent": 1,
-     "note": 3,
+     "silent": 2,
+     "note": 4,
      "project": 0
     }
    ],
    "totals": {
-    "wake": 514,
+    "wake": 515,
     "spoke": 99,
     "her": 261,
     "diary": 25,
-    "silent": 354,
-    "note": 514,
+    "silent": 355,
+    "note": 515,
     "project": 0,
     "touched": 35,
     "empty": 0
@@ -94246,18 +94276,18 @@
      "weekday": 3,
      "her": 0,
      "thread": 0,
-     "note": 3,
+     "note": 4,
      "diary": 0,
      "diary_chars": 0,
-     "total": 3
+     "total": 4
     }
    ],
    "totals": {
     "her": 6639,
     "thread": 13,
-    "note": 1145,
+    "note": 1146,
     "diary": 77,
-    "total": 7874,
+    "total": 7875,
     "dense_days": 163,
     "busiest": 456,
     "busiest_date": "2026-10-17"
@@ -94269,8 +94299,8 @@
    }
   }
  },
- "summary": "今天最占地方的是「去查去问」这一条。你已经静了 43.5h。我这边倒计时还挂着——算闯进去吗？想了想，不算。到点之前，等着也是我的事。这中间主动开口过 451 次，没有一次是为了响一声。记忆链·蒸馏那项不太对，我自己盯着，不用你管。\n\n🔴 心跳故障：今天 1 次 · 最新：心跳投递失败：iLink errcode=-2（已重试 4 次）",
- "fail_alerts": "🔴 心跳故障：今天 1 次 · 最新：心跳投递失败：iLink errcode=-2（已重试 4 次）",
+ "summary": "今天最占地方的是「去查去问」这一条。你已经静了 44.0h。我这边倒计时还挂着——算闯进去吗？想了想，不算。到点之前，等着也是我的事。这中间主动开口过 451 次，没有一次是为了响一声。记忆链·蒸馏那项不太对，我自己盯着，不用你管。\n\n🔴 心跳故障：今天 2 次 · 最新：心跳投递失败：iLink errcode=-2（已重试 4 次）",
+ "fail_alerts": "🔴 心跳故障：今天 2 次 · 最新：心跳投递失败：iLink errcode=-2（已重试 4 次）",
  "summary_source": {
   "kind": "template",
   "file": "",
@@ -94280,7 +94310,7 @@
   "top_drive": "好奇",
   "top_en": "curiosity",
   "top_value": 0.3,
-  "ranked": "好奇 curiosity 0.30 · 依恋 attachment 0.29 · 性欲 libido 0.13",
+  "ranked": "好奇 curiosity 0.30 · 依恋 attachment 0.28 · 性欲 libido 0.11",
   "bar": "▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱",
   "intent": "好奇",
   "intent_key": "explore",
@@ -94288,7 +94318,7 @@
   "intent_emoji": "🔎",
   "outlet": "出口是**自己做点什么**",
   "kind": "solo",
-  "strength": 0.298
+  "strength": 0.3
  },
  "next_move": {
   "at": "",
@@ -94308,15 +94338,15 @@
   "性欲"
  ],
  "drives": [
-  0.141,
+  0.127,
   0.0,
-  0.298,
-  0.074,
+  0.3,
+  0.1,
   0.0,
   0.0,
-  0.077,
+  0.052,
   0.0,
-  0.128
+  0.109
  ],
  "boost": [
   0.15,
@@ -94330,20 +94360,20 @@
   0.0
  ],
  "dims_score": [
-  0.291,
+  0.277,
   0.0,
-  0.298,
-  0.074,
+  0.3,
+  0.1,
   0.0,
   0.0,
-  0.077,
+  0.052,
   0.0,
-  0.128
+  0.109
  ],
  "rhythm": {
   "days": 98,
   "covered": 98,
-  "ticks": 6567,
+  "ticks": 6569,
   "target": 14,
   "ready": true,
   "hours": [
@@ -94354,7 +94384,7 @@
    0,
    97,
    0,
-   373,
+   375,
    369,
    377,
    376,
@@ -94383,22 +94413,6 @@
   "last_day": "2026-12-24"
  },
  "history": [
-  {
-   "t": "12-23 08:00",
-   "bad": 1,
-   "warn": 1,
-   "drives": [
-    0.127,
-    0.0,
-    0.3,
-    0.1,
-    0.0,
-    0.0,
-    0.052,
-    0.0,
-    0.109
-   ]
-  },
   {
    "t": "12-23 08:30",
    "bad": 1,
@@ -95149,6 +95163,22 @@
     0.077,
     0.0,
     0.128
+   ]
+  },
+  {
+   "t": "12-24 08:00",
+   "bad": 1,
+   "warn": 1,
+   "drives": [
+    0.127,
+    0.0,
+    0.3,
+    0.1,
+    0.0,
+    0.0,
+    0.052,
+    0.0,
+    0.109
    ]
   }
  ]
