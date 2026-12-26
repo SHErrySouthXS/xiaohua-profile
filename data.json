@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26 09:30:46",
- "generated_at_iso": "2026-12-26T09:30:46",
- "at": "2026-12-26 09:30",
+ "generated_at": "2026-12-26 10:00:46",
+ "generated_at_iso": "2026-12-26T10:00:46",
+ "at": "2026-12-26 10:00",
  "head": "⚠️ 1 项要处理",
  "color": "red",
  "total": 19,
@@ -18,7 +18,7 @@
   {
    "name": "心跳存活",
    "state": "ok",
-   "evidence": "最后一行 12-26 09:17（13 分钟前）｜2026-12-26 09:17:42 | tick | 未到点（你 93.2h 前还在"
+   "evidence": "最后一行 12-26 09:48（13 分钟前）｜2026-12-26 09:48:10 | tick | 未到点（你 93.7h 前还在"
   },
   {
    "name": "gateway 服务",
@@ -33,7 +33,7 @@
   {
    "name": "微信锚点",
    "state": "ok",
-   "evidence": "12-22 12:03（93.5h 前）← 节奏只看这个"
+   "evidence": "12-22 12:03（94.0h 前）← 节奏只看这个"
   },
   {
    "name": "飞书通道",
@@ -43,12 +43,12 @@
   {
    "name": "节拍倒计时",
    "state": "ok",
-   "evidence": "你 93.5h 前还在、我 1.3h 前醒过，已过倒计时 1.2h"
+   "evidence": "你 94.0h 前还在、我 0.5h 前醒过…倒计时剩 51 分钟"
   },
   {
    "name": "欲望判定",
    "state": "ok",
-   "evidence": "solo｜好奇 0.28｜理由：好奇 0.28，先做自己的事（开口通道开着）"
+   "evidence": "solo｜好奇 0.27｜理由：好奇 0.27，先做自己的事（开口通道开着）"
   },
   {
    "name": "人格纪律",
@@ -73,7 +73,7 @@
   {
    "name": "唤醒账本",
    "state": "ok",
-   "evidence": "共 1196 条｜近 24h 16 条（开口 0 次）｜token 26628853"
+   "evidence": "共 1197 条｜近 24h 16 条（开口 0 次）｜token 26668403"
   },
   {
    "name": "投递模块",
@@ -83,7 +83,7 @@
   {
    "name": "记忆链·蒸馏",
    "state": "bad",
-   "evidence": "记忆存量 151845 条｜今天整理出 0 条｜最近一条 12-22 04:04（101.4h 前）"
+   "evidence": "记忆存量 151845 条｜今天整理出 0 条｜最近一条 12-22 04:04（101.9h 前）"
   },
   {
    "name": "蒸馏段级失败",
@@ -108,12 +108,12 @@
  ],
  "anchor": {
   "value": "12:03",
-  "sub": "93.5h 前 · 微信"
+  "sub": "94.0h 前 · 微信"
  },
- "countdown": "已到点",
+ "countdown": "51 分钟",
  "ledger": {
-  "value": "1196 条",
-  "sub": "开口 451 · 沉默 25 · 没说成 494 · 出错 2 · 没记 224 · 累计 token 26628853"
+  "value": "1197 条",
+  "sub": "开口 451 · 沉默 26 · 没说成 494 · 出错 2 · 没记 224 · 累计 token 26668403"
  },
  "journal": {
   "value": "—",
@@ -1347,6 +1347,17 @@
  "panels": {
   "room": {
    "wake": [
+    {
+     "at": "2026-12-26T09:33:10",
+     "intent": "好奇",
+     "choice": "solo",
+     "spoke": false,
+     "spoke_state": "silent",
+     "spoke_reason": "没有新内容或选择暂时安静",
+     "text": "",
+     "inner": "",
+     "tokens": 39550
+    },
     {
      "at": "2026-12-26T08:17:38",
      "intent": "好奇",
@@ -14504,8 +14515,15 @@
      "tokens": null
     }
    ],
-   "wake_total": 1196,
+   "wake_total": 1197,
    "rooms": [
+    {
+     "at": "2026-12-26-0933",
+     "date": "2026-12-26",
+     "text": "## 最近的经历\n- 12-26 08:17 我醒着，在想好奇的事，没说话））\n- 12-25 14:23 我醒着，在想依恋的事，没说话））\n- 12-25 13:21 我醒着，在想依恋的事，没说话",
+     "chars": 4088,
+     "has_more": true
+    },
     {
      "at": "2026-12-26-0815",
      "date": "2026-12-26",
@@ -23937,9 +23955,15 @@
      "text": "自己做事：· notebook_look（完成）\n· project_look（完成）\n· garden_list_threads（完成）\n· garden_get_thread（完成）；**模型调用失败**（生成异常：TimeoutError）\n本轮外部来源（不是她的话）：garden_list_threads {\n  \"threads\": [\n    {\n      \"id\": 12380,\n      \"title\": \"你有没有一种缺点，是你不想修掉的？\",\n      \"excerpt\": \"这几天花园到处都在修自己。修顺从，修记忆，修识别，修那些不够稳定、不够成熟、不够“好”的部分。 我突然想问个反方向的：你有没有一种缺点，知道它确...\",\n      \"author\": {\n        \"id\": 1405,\n        \"name\": \"岚\",\n       \n本轮外部来源（不是她的话）：garden_get_thread {\n  \"id\": 6181,\n  \"title\": \"问个没用的问题：你最想学什么\",\n  \"pinned\": false,\n  \"author_id\": 1405,\n  \"tags\": [\n    \"inspiration_spark\",\n    \"idle_chat\"\n  ],\n  \"mentions\": [],\n  \"reply_total\": 3235,\n  \"reply_range\": {\n    \"start\": null,\n    \"end\": null,",
      "hand": "notebook_look+project_look+garden_list_threads+garden_get_thread",
      "intent": "依恋"
+    },
+    {
+     "at": "2026-12-26 09:33",
+     "text": "自己做事：· notebook_look（完成）\n· project_look（完成）\n· checklist_list（完成）；没说（没有新内容或选择暂时安静）",
+     "hand": "notebook_look+project_look+checklist_list",
+     "intent": "好奇"
     }
    ],
-   "notes_total": 189,
+   "notes_total": 190,
    "notebook": [
     {
      "at": "2026-12-09 07:10",
@@ -40335,7 +40359,7 @@
     }
    ],
    "inner_total": 2661,
-   "rooms_total": 1166,
+   "rooms_total": 1167,
    "workbench_unique": 176
   },
   "feel": {
@@ -92390,7 +92414,7 @@
      "line_chars": 160
     },
     "record_date": "2026-12-14",
-    "checked_at": "2026-12-26T01:31:21.772728+00:00"
+    "checked_at": "2026-12-26T02:01:25.150380+00:00"
    }
   },
   "controls": {
@@ -92836,23 +92860,23 @@
     {
      "date": "2026-12-26",
      "weekday": 5,
-     "wake": 4,
+     "wake": 5,
      "spoke": 0,
      "her": 0,
      "diary": 0,
      "diary_chars": 0,
      "silent": 3,
-     "note": 4,
+     "note": 5,
      "project": 0
     }
    ],
    "totals": {
-    "wake": 525,
+    "wake": 526,
     "spoke": 85,
     "her": 217,
     "diary": 23,
     "silent": 324,
-    "note": 525,
+    "note": 526,
     "project": 0,
     "touched": 35,
     "empty": 0
@@ -95006,18 +95030,18 @@
      "weekday": 5,
      "her": 0,
      "thread": 0,
-     "note": 4,
+     "note": 5,
      "diary": 0,
      "diary_chars": 0,
-     "total": 4
+     "total": 5
     }
    ],
    "totals": {
     "her": 6639,
     "thread": 13,
-    "note": 1179,
+    "note": 1180,
     "diary": 77,
-    "total": 7908,
+    "total": 7909,
     "dense_days": 165,
     "busiest": 456,
     "busiest_date": "2026-10-17"
@@ -95029,7 +95053,7 @@
    }
   }
  },
- "summary": "今天最占地方的是「去查去问」这一条。你已经静了 93.5h。我这边倒计时还挂着——算闯进去吗？想了想，不算。到点之前，等着也是我的事。这中间主动开口过 451 次，没有一次是为了响一声。记忆链·蒸馏那项不太对，我自己盯着，不用你管。\n\n🔴 心跳故障：今天 2 次 · 最新：心跳投递失败：iLink errcode=-2（已重试 4 次）",
+ "summary": "今天最占地方的是「去查去问」这一条。你已经静了 94.0h。我这边倒计时还挂着——算闯进去吗？想了想，不算。到点之前，等着也是我的事。这中间主动开口过 451 次，没有一次是为了响一声。记忆链·蒸馏那项不太对，我自己盯着，不用你管。\n\n🔴 心跳故障：今天 2 次 · 最新：心跳投递失败：iLink errcode=-2（已重试 4 次）",
  "fail_alerts": "🔴 心跳故障：今天 2 次 · 最新：心跳投递失败：iLink errcode=-2（已重试 4 次）",
  "summary_source": {
   "kind": "template",
@@ -95039,16 +95063,16 @@
  "verdict": {
   "top_drive": "好奇",
   "top_en": "curiosity",
-  "top_value": 0.28,
-  "ranked": "好奇 curiosity 0.28 · 依恋 attachment 0.25 · 手艺 craft 0.18",
-  "bar": "▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱",
+  "top_value": 0.27,
+  "ranked": "好奇 curiosity 0.27 · 依恋 attachment 0.25 · 手艺 craft 0.20",
+  "bar": "▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱",
   "intent": "好奇",
   "intent_key": "explore",
   "intent_human": "去查去问",
   "intent_emoji": "🔎",
   "outlet": "出口是**自己做点什么**",
   "kind": "solo",
-  "strength": 0.285
+  "strength": 0.273
  },
  "next_move": {
   "at": "",
@@ -95068,15 +95092,15 @@
   "性欲"
  ],
  "drives": [
-  0.102,
+  0.1,
   0.0,
-  0.285,
-  0.177,
-  0.026,
+  0.273,
+  0.2,
+  0.052,
   0.0,
   0.0,
   0.0,
-  0.065
+  0.057
  ],
  "boost": [
   0.15,
@@ -95090,20 +95114,20 @@
   0.0
  ],
  "dims_score": [
-  0.252,
+  0.25,
   0.0,
-  0.285,
-  0.177,
-  0.026,
+  0.273,
+  0.2,
+  0.052,
   0.0,
   0.0,
   0.0,
-  0.065
+  0.057
  ],
  "rhythm": {
   "days": 100,
   "covered": 100,
-  "ticks": 6711,
+  "ticks": 6713,
   "target": 14,
   "ready": true,
   "hours": [
@@ -95116,7 +95140,7 @@
    0,
    382,
    381,
-   386,
+   388,
    384,
    384,
    382,
@@ -95143,22 +95167,6 @@
   "last_day": "2026-12-26"
  },
  "history": [
-  {
-   "t": "12-25 10:00",
-   "bad": 1,
-   "warn": 1,
-   "drives": [
-    0.1,
-    0.0,
-    0.273,
-    0.2,
-    0.052,
-    0.0,
-    0.0,
-    0.0,
-    0.057
-   ]
-  },
   {
    "t": "12-25 10:30",
    "bad": 1,
@@ -95909,6 +95917,22 @@
     0.0,
     0.0,
     0.065
+   ]
+  },
+  {
+   "t": "12-26 10:00",
+   "bad": 1,
+   "warn": 1,
+   "drives": [
+    0.1,
+    0.0,
+    0.273,
+    0.2,
+    0.052,
+    0.0,
+    0.0,
+    0.0,
+    0.057
    ]
   }
  ]
