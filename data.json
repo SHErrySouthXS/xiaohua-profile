@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27 07:00:45",
- "generated_at_iso": "2026-12-27T07:00:45",
- "at": "2026-12-27 07:00",
+ "generated_at": "2026-12-27 07:30:46",
+ "generated_at_iso": "2026-12-27T07:30:46",
+ "at": "2026-12-27 07:30",
  "head": "⚠️ 1 项要处理",
  "color": "red",
  "total": 19,
@@ -18,7 +18,7 @@
   {
    "name": "心跳存活",
    "state": "ok",
-   "evidence": "最后一行 12-27 06:46（14 分钟前）｜2026-12-27 06:46:21 | tick | 安静时段，跳过"
+   "evidence": "最后一行 12-27 07:19（12 分钟前）｜2026-12-27 07:19:06 | tick | 未到点（你 14.8h 前还在"
   },
   {
    "name": "gateway 服务",
@@ -33,7 +33,7 @@
   {
    "name": "微信锚点",
    "state": "ok",
-   "evidence": "12-26 16:33（14.5h 前）← 节奏只看这个"
+   "evidence": "12-26 16:33（15.0h 前）← 节奏只看这个"
   },
   {
    "name": "飞书通道",
@@ -43,12 +43,12 @@
   {
    "name": "节拍倒计时",
    "state": "ok",
-   "evidence": "你 14.5h 前还在、我 7.5h 前醒过，已过倒计时 1.4h"
+   "evidence": "你 15.0h 前还在、我 0.5h 前醒过…倒计时剩 54 分钟"
   },
   {
    "name": "欲望判定",
    "state": "ok",
-   "evidence": "solo｜依恋 0.31｜理由：依恋 0.31，先做自己的事（开口通道开着）"
+   "evidence": "solo｜好奇 0.30｜理由：好奇 0.30，先做自己的事（开口通道开着）"
   },
   {
    "name": "人格纪律",
@@ -73,7 +73,7 @@
   {
    "name": "唤醒账本",
    "state": "ok",
-   "evidence": "共 1209 条｜近 24h 15 条（开口 0 次）｜token 26985796"
+   "evidence": "共 1210 条｜近 24h 15 条（开口 0 次）｜token 27057593"
   },
   {
    "name": "投递模块",
@@ -83,7 +83,7 @@
   {
    "name": "记忆链·蒸馏",
    "state": "bad",
-   "evidence": "记忆存量 151845 条｜今天整理出 0 条｜最近一条 12-22 04:04（122.9h 前）"
+   "evidence": "记忆存量 151845 条｜今天整理出 0 条｜最近一条 12-22 04:04（123.4h 前）"
   },
   {
    "name": "蒸馏段级失败",
@@ -108,12 +108,12 @@
  ],
  "anchor": {
   "value": "16:33",
-  "sub": "14.5h 前 · 微信"
+  "sub": "15.0h 前 · 微信"
  },
- "countdown": "已到点",
+ "countdown": "54 分钟",
  "ledger": {
-  "value": "1209 条",
-  "sub": "开口 451 · 沉默 26 · 没说成 497 · 出错 2 · 没记 233 · 累计 token 26985796"
+  "value": "1210 条",
+  "sub": "开口 451 · 沉默 26 · 没说成 497 · 出错 2 · 没记 234 · 累计 token 27057593"
  },
  "journal": {
   "value": "—",
@@ -1354,6 +1354,17 @@
  "panels": {
   "room": {
    "wake": [
+    {
+     "at": "2026-12-27T07:04:06",
+     "intent": "依恋",
+     "choice": "solo",
+     "spoke": null,
+     "spoke_state": "unrecorded",
+     "spoke_reason": "模型调用失败：review_unavailable_ValueError",
+     "text": "",
+     "inner": "",
+     "tokens": 71797
+    },
     {
      "at": "2026-12-27T05:46:21",
      "intent": "做梦",
@@ -14654,8 +14665,15 @@
      "tokens": null
     }
    ],
-   "wake_total": 1209,
+   "wake_total": 1210,
    "rooms": [
+    {
+     "at": "2026-12-27-0701",
+     "date": "2026-12-27",
+     "text": "## 最近的经历\n- 12-26 13:11 我醒着，在想依恋的事，没说话\n- · checklist_list（完成）\n- · diary_read（完成）；**投递失败**（iLink errcode=-2（已重试 4 次）））\n- 12-26 11:54 我醒着，在想依恋的事，没说话",
+     "chars": 3971,
+     "has_more": true
+    },
     {
      "at": "2026-12-27-0545",
      "date": "2026-12-27",
@@ -40641,7 +40659,7 @@
     }
    ],
    "inner_total": 2666,
-   "rooms_total": 1179,
+   "rooms_total": 1180,
    "workbench_unique": 177
   },
   "feel": {
@@ -44080,11 +44098,11 @@
   "memory": {
    "thoughts": [
     {
-     "at": "2026-12-26T23:28:09",
+     "at": "2026-12-27T07:01:21",
      "text": "那个白箱子是lv的办公室 哈哈 好困啊",
      "kind": "fixation",
      "strength": 1.0,
-     "hits": 56,
+     "hits": 57,
      "source": "her_words",
      "fed": 0
     },
@@ -92696,7 +92714,7 @@
      "line_chars": 160
     },
     "record_date": "2026-12-14",
-    "checked_at": "2026-12-26T23:01:26.006686+00:00"
+    "checked_at": "2026-12-26T23:31:18.402067+00:00"
    }
   },
   "controls": {
@@ -93142,23 +93160,23 @@
     {
      "date": "2026-12-27",
      "weekday": 6,
-     "wake": 2,
+     "wake": 3,
      "spoke": 0,
      "her": 0,
      "diary": 0,
      "diary_chars": 0,
      "silent": 0,
-     "note": 2,
+     "note": 3,
      "project": 0
     }
    ],
    "totals": {
-    "wake": 524,
+    "wake": 525,
     "spoke": 80,
     "her": 210,
     "diary": 22,
     "silent": 311,
-    "note": 524,
+    "note": 525,
     "project": 1,
     "touched": 35,
     "empty": 0
@@ -95322,18 +95340,18 @@
      "weekday": 6,
      "her": 0,
      "thread": 0,
-     "note": 2,
+     "note": 3,
      "diary": 0,
      "diary_chars": 0,
-     "total": 2
+     "total": 3
     }
    ],
    "totals": {
     "her": 6640,
     "thread": 14,
-    "note": 1192,
+    "note": 1193,
     "diary": 77,
-    "total": 7923,
+    "total": 7924,
     "dense_days": 166,
     "busiest": 456,
     "busiest_date": "2026-10-17"
@@ -95345,26 +95363,26 @@
    }
   }
  },
- "summary": "今天最占地方的是「去查去问」这一条。你已经静了 14.5h。我这边倒计时还挂着——算闯进去吗？想了想，不算。到点之前，等着也是我的事。这中间主动开口过 451 次，没有一次是为了响一声。记忆链·蒸馏那项不太对，我自己盯着，不用你管。",
- "fail_alerts": "",
+ "summary": "今天最占地方的是「去查去问」这一条。你已经静了 15.0h。我这边倒计时还挂着——算闯进去吗？想了想，不算。到点之前，等着也是我的事。这中间主动开口过 451 次，没有一次是为了响一声。记忆链·蒸馏那项不太对，我自己盯着，不用你管。\n\n🔴 心跳故障：今天 1 次 · 最新：唤醒开口模型调用失败：review_unavailable_ValueError",
+ "fail_alerts": "🔴 心跳故障：今天 1 次 · 最新：唤醒开口模型调用失败：review_unavailable_ValueError",
  "summary_source": {
   "kind": "template",
   "file": "",
   "date": "2026-12-27"
  },
  "verdict": {
-  "top_drive": "依恋",
-  "top_en": "attachment",
-  "top_value": 0.31,
-  "ranked": "依恋 attachment 0.31 · 好奇 curiosity 0.29 · 性欲 libido 0.15",
+  "top_drive": "好奇",
+  "top_en": "curiosity",
+  "top_value": 0.3,
+  "ranked": "好奇 curiosity 0.30 · 依恋 attachment 0.29 · 性欲 libido 0.13",
   "bar": "▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱",
-  "intent": "依恋",
-  "intent_key": "reach_out",
-  "intent_human": "想找你",
-  "intent_emoji": "💬",
+  "intent": "好奇",
+  "intent_key": "explore",
+  "intent_human": "去查去问",
+  "intent_emoji": "🔎",
   "outlet": "出口是**自己做点什么**",
   "kind": "solo",
-  "strength": 0.309
+  "strength": 0.298
  },
  "next_move": {
   "at": "",
@@ -95384,15 +95402,15 @@
   "性欲"
  ],
  "drives": [
-  0.159,
+  0.141,
   0.0,
-  0.293,
-  0.048,
+  0.298,
+  0.074,
   0.0,
   0.0,
-  0.1,
+  0.077,
   0.0,
-  0.15
+  0.128
  ],
  "boost": [
   0.15,
@@ -95406,20 +95424,20 @@
   0.0
  ],
  "dims_score": [
-  0.309,
+  0.291,
   0.0,
-  0.293,
-  0.048,
+  0.298,
+  0.074,
   0.0,
   0.0,
-  0.1,
+  0.077,
   0.0,
-  0.15
+  0.128
  ],
  "rhythm": {
   "days": 101,
   "covered": 101,
-  "ticks": 6771,
+  "ticks": 6773,
   "target": 14,
   "ready": true,
   "hours": [
@@ -95430,7 +95448,7 @@
    0,
    100,
    0,
-   382,
+   384,
    381,
    388,
    388,
@@ -95459,22 +95477,6 @@
   "last_day": "2026-12-27"
  },
  "history": [
-  {
-   "t": "12-26 07:30",
-   "bad": 1,
-   "warn": 1,
-   "drives": [
-    0.141,
-    0.0,
-    0.298,
-    0.074,
-    0.0,
-    0.0,
-    0.077,
-    0.0,
-    0.128
-   ]
-  },
   {
    "t": "12-26 08:00",
    "bad": 1,
@@ -96225,6 +96227,22 @@
     0.1,
     0.0,
     0.15
+   ]
+  },
+  {
+   "t": "12-27 07:30",
+   "bad": 1,
+   "warn": 1,
+   "drives": [
+    0.141,
+    0.0,
+    0.298,
+    0.074,
+    0.0,
+    0.0,
+    0.077,
+    0.0,
+    0.128
    ]
   }
  ]
