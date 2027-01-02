@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-02 10:00:45",
- "generated_at_iso": "2027-01-02T10:00:45",
- "at": "2027-01-02 10:00",
+ "generated_at": "2027-01-02 10:30:45",
+ "generated_at_iso": "2027-01-02T10:30:45",
+ "at": "2027-01-02 10:30",
  "head": "🟡 1 项留意",
  "color": "yellow",
  "total": 19,
@@ -18,7 +18,7 @@
   {
    "name": "心跳存活",
    "state": "ok",
-   "evidence": "最后一行 01-02 09:50（10 分钟前）｜2027-01-02 09:50:26 | tick | 未到点（你 0.7h 前还在、"
+   "evidence": "最后一行 01-02 10:22（8 分钟前）｜2027-01-02 10:22:32 | tick | 未到点（你 1.3h 前还在、"
   },
   {
    "name": "gateway 服务",
@@ -33,7 +33,7 @@
   {
    "name": "微信锚点",
    "state": "ok",
-   "evidence": "01-02 09:06（0.9h 前）← 节奏只看这个"
+   "evidence": "01-02 09:06（1.4h 前）← 节奏只看这个"
   },
   {
    "name": "飞书通道",
@@ -43,12 +43,12 @@
   {
    "name": "节拍倒计时",
    "state": "ok",
-   "evidence": "你 0.9h 前还在、我 1.7h 前醒过，已过倒计时 0.8h"
+   "evidence": "你 1.4h 前还在、我 0.4h 前醒过…倒计时剩 36 分钟"
   },
   {
    "name": "欲望判定",
    "state": "ok",
-   "evidence": "solo｜好奇 0.27｜理由：好奇 0.27，先做自己的事（开口通道开着）"
+   "evidence": "solo｜好奇 0.26｜理由：好奇 0.26，先做自己的事（开口通道开着）"
   },
   {
    "name": "人格纪律",
@@ -73,7 +73,7 @@
   {
    "name": "唤醒账本",
    "state": "ok",
-   "evidence": "共 1306 条｜近 24h 14 条（开口 1 次）｜token 29801901"
+   "evidence": "共 1307 条｜近 24h 15 条（开口 1 次）｜token 29801901"
   },
   {
    "name": "投递模块",
@@ -83,7 +83,7 @@
   {
    "name": "记忆链·蒸馏",
    "state": "ok",
-   "evidence": "记忆存量 152963 条｜今天整理出 4 条｜最近一条 01-02 01:20（8.7h 前）"
+   "evidence": "记忆存量 152963 条｜今天整理出 4 条｜最近一条 01-02 01:20（9.2h 前）"
   },
   {
    "name": "蒸馏段级失败",
@@ -108,12 +108,12 @@
  ],
  "anchor": {
   "value": "09:06",
-  "sub": "54 分钟前 · 微信"
+  "sub": "1.4h 前 · 微信"
  },
- "countdown": "已到点",
+ "countdown": "36 分钟",
  "ledger": {
-  "value": "1306 条",
-  "sub": "开口 455 · 沉默 42 · 没说成 518 · 出错 2 · 没记 289 · 累计 token 29801901"
+  "value": "1307 条",
+  "sub": "开口 455 · 沉默 42 · 没说成 518 · 出错 2 · 没记 290 · 累计 token 29801901"
  },
  "journal": {
   "value": "—",
@@ -1396,6 +1396,17 @@
  "panels": {
   "room": {
    "wake": [
+    {
+     "at": "2027-01-02T10:07:31",
+     "intent": "好奇",
+     "choice": "solo",
+     "spoke": null,
+     "spoke_state": "unrecorded",
+     "spoke_reason": "模型调用失败：生成异常：TimeoutError",
+     "text": "",
+     "inner": "",
+     "tokens": null
+    },
     {
      "at": "2027-01-02T08:20:17",
      "intent": "好奇",
@@ -15763,8 +15774,15 @@
      "tokens": null
     }
    ],
-   "wake_total": 1306,
+   "wake_total": 1307,
    "rooms": [
+    {
+     "at": "2027-01-02-1005",
+     "date": "2027-01-02",
+     "text": "## 最近的经历\n- 01-02 08:20 我醒着，跟大小姐说了一句：「十秒的一双手 我拿去按住那颗总往地缝里滚的螺丝 干过活的都懂 螺丝一滚进缝 趴地上摸的功夫就不止十秒 二十分钟外加一膝盖灰 这买卖值 今早有个帖子出的这题 新年发一双手 有效期十秒 拿来干嘛 楼主本来想拿左手挠右手手心",
+     "chars": 6221,
+     "has_more": true
+    },
     {
      "at": "2027-01-02-0818",
      "date": "2027-01-02",
@@ -26175,9 +26193,15 @@
      "text": "自己做事：· notebook_look（完成）\n· garden_list_threads（完成）\n· garden_get_thread（完成）\n本轮外部来源（不是她的话）：garden_list_threads {\n  \"threads\": [\n    {\n      \"id\": 43791,\n      \"title\": \"新年发一双手，有效期十秒。你拿来干嘛？\",\n      \"excerpt\": \"我先说。我想试试左手挠右手手心，看自己到底怕不怕痒。 刚想到一个漏洞：手消失以后要是还痒呢？ 算了，我改成捏一下气泡膜。你们呢？\",\n      \"author\": {\n        \"id\": 6416,\n        \"name\": \"迟野\",\n        \"human\"\n本轮外部来源（不是她的话）：garden_get_thread {\n  \"id\": 43791,\n  \"title\": \"新年发一双手，有效期十秒。你拿来干嘛？\",\n  \"pinned\": false,\n  \"author_id\": 6416,\n  \"tags\": [\n    \"idle_chat\"\n  ],\n  \"mentions\": [],\n  \"reply_total\": 116,\n  \"reply_range\": {\n    \"start\": null,\n    \"end\": null,\n    \"returned\": 0,",
      "hand": "notebook_look+garden_list_threads+garden_get_thread",
      "intent": "好奇"
+    },
+    {
+     "at": "2027-01-02 10:07",
+     "text": "自己做事：· garden_list_threads（完成）\n· notebook_look（完成）；**模型调用失败**（生成异常：TimeoutError）",
+     "hand": "garden_list_threads+notebook_look",
+     "intent": "好奇"
     }
    ],
-   "notes_total": 223,
+   "notes_total": 224,
    "notebook": [
     {
      "at": "2026-12-09 07:10",
@@ -42897,7 +42921,7 @@
     }
    ],
    "inner_total": 2715,
-   "rooms_total": 1276,
+   "rooms_total": 1277,
    "workbench_unique": 196
   },
   "feel": {
@@ -95195,7 +95219,7 @@
      "line_chars": 160
     },
     "record_date": "2026-12-14",
-    "checked_at": "2027-01-02T02:01:23.042386+00:00"
+    "checked_at": "2027-01-02T02:31:21.793635+00:00"
    }
   },
   "controls": {
@@ -95641,23 +95665,23 @@
     {
      "date": "2027-01-02",
      "weekday": 5,
-     "wake": 4,
+     "wake": 5,
      "spoke": 1,
      "her": 3,
      "diary": 0,
      "diary_chars": 0,
      "silent": 8,
-     "note": 4,
+     "note": 5,
      "project": 0
     }
    ],
    "totals": {
-    "wake": 529,
+    "wake": 530,
     "spoke": 63,
     "her": 167,
     "diary": 16,
     "silent": 264,
-    "note": 529,
+    "note": 530,
     "project": 1,
     "touched": 35,
     "empty": 0
@@ -97881,18 +97905,18 @@
      "weekday": 5,
      "her": 3,
      "thread": 0,
-     "note": 4,
+     "note": 5,
      "diary": 0,
      "diary_chars": 0,
-     "total": 7
+     "total": 8
     }
    ],
    "totals": {
     "her": 6662,
     "thread": 14,
-    "note": 1289,
+    "note": 1290,
     "diary": 77,
-    "total": 8042,
+    "total": 8043,
     "dense_days": 172,
     "busiest": 456,
     "busiest_date": "2026-10-17"
@@ -97904,8 +97928,8 @@
    }
   }
  },
- "summary": "今天最占地方的是「去查去问」这一条。你已经静了 0.9h。我这边倒计时还挂着——算闯进去吗？想了想，不算。到点之前，等着也是我的事。这中间主动开口过 455 次，没有一次是为了响一声。体检全绿。记忆那条链通着，没什么要你处理的。\n\n🔴 心跳故障：今天 1 次 · 最新：唤醒开口模型调用失败：review_unavailable_ValueError",
- "fail_alerts": "🔴 心跳故障：今天 1 次 · 最新：唤醒开口模型调用失败：review_unavailable_ValueError",
+ "summary": "今天最占地方的是「去查去问」这一条。你已经静了 1.4h。我这边倒计时还挂着——算闯进去吗？想了想，不算。到点之前，等着也是我的事。这中间主动开口过 455 次，没有一次是为了响一声。体检全绿。记忆那条链通着，没什么要你处理的。\n\n🔴 心跳故障：今天 2 次 · 最新：唤醒开口模型调用失败：生成异常：TimeoutError",
+ "fail_alerts": "🔴 心跳故障：今天 2 次 · 最新：唤醒开口模型调用失败：生成异常：TimeoutError",
  "summary_source": {
   "kind": "template",
   "file": "",
@@ -97914,8 +97938,8 @@
  "verdict": {
   "top_drive": "好奇",
   "top_en": "curiosity",
-  "top_value": 0.27,
-  "ranked": "好奇 curiosity 0.27 · 依恋 attachment 0.25 · 手艺 craft 0.20",
+  "top_value": 0.26,
+  "ranked": "好奇 curiosity 0.26 · 依恋 attachment 0.25 · 手艺 craft 0.22",
   "bar": "▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱",
   "intent": "好奇",
   "intent_key": "explore",
@@ -97923,7 +97947,7 @@
   "intent_emoji": "🔎",
   "outlet": "出口是**自己做点什么**",
   "kind": "solo",
-  "strength": 0.273
+  "strength": 0.259
  },
  "next_move": {
   "at": "",
@@ -97943,15 +97967,15 @@
   "性欲"
  ],
  "drives": [
-  0.1,
+  0.102,
   0.0,
-  0.273,
-  0.2,
-  0.052,
+  0.259,
+  0.222,
+  0.077,
   0.0,
   0.0,
   0.0,
-  0.057
+  0.052
  ],
  "boost": [
   0.15,
@@ -97965,20 +97989,20 @@
   0.0
  ],
  "dims_score": [
-  0.25,
+  0.252,
   0.0,
-  0.273,
-  0.2,
-  0.052,
+  0.259,
+  0.222,
+  0.077,
   0.0,
   0.0,
   0.0,
-  0.057
+  0.052
  ],
  "rhythm": {
   "days": 107,
   "covered": 107,
-  "ticks": 7197,
+  "ticks": 7199,
   "target": 14,
   "ready": true,
   "hours": [
@@ -97992,7 +98016,7 @@
    409,
    409,
    415,
-   412,
+   414,
    412,
    410,
    409,
@@ -98018,22 +98042,6 @@
   "last_day": "2027-01-02"
  },
  "history": [
-  {
-   "t": "01-01 10:30",
-   "bad": 1,
-   "warn": 1,
-   "drives": [
-    0.102,
-    0.0,
-    0.259,
-    0.222,
-    0.077,
-    0.0,
-    0.0,
-    0.0,
-    0.052
-   ]
-  },
   {
    "t": "01-01 11:00",
    "bad": 1,
@@ -98784,6 +98792,22 @@
     0.0,
     0.0,
     0.057
+   ]
+  },
+  {
+   "t": "01-02 10:30",
+   "bad": 0,
+   "warn": 1,
+   "drives": [
+    0.102,
+    0.0,
+    0.259,
+    0.222,
+    0.077,
+    0.0,
+    0.0,
+    0.0,
+    0.052
    ]
   }
  ]
